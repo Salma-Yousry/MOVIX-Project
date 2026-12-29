@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOVIX | Cart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Lato:wght@400;700&family=Source+Code+Pro:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../CSS/cart.css">
+</head>
+<body>
+  <main class="cart-page">
+    <h1>Your Booking Cart</h1>
+    <div class="cart-layout">
+      <article class="cart-card cart-item">
+        <img class="cart-poster" id="poster" alt="">
+        <div class="cart-info">
+          <div class="cart-details">
+            <div>
+              <h2 id="title">Loading…</h2>
+              <p id="venue"></p>
+              <span class="cart-seats" id="seats"></span>
+            </div>
+            <strong class="cart-price" id="price"></strong>
+          </div>
+          <div class="cart-bottom">
+            <div class="cart-qty">
+              Tickets:
+              <span>
+                <button type="button" id="minus" aria-label="Remove ticket">−</button>
+                <b id="qty"></b>
+                <button type="button" id="plus" aria-label="Add ticket">+</button>
+              </span>
+            </div>
+            <button type="button" class="cart-remove" id="remove">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M3 6h18M8 6V3h8v3M5 6l1 15h12l1-15M10 10v7M14 10v7"/>
+              </svg>
+              Remove Booking
+            </button>
+          </div>
+        </div>
+      </article>
+      <aside class="cart-card cart-summary">
+        <h2>Order Summary</h2>
+        <label for="promo">Promo Code</label>
+        <div class="cart-promo">
+          <input id="promo" type="text" placeholder="TRY MOVIX20">
+          <button type="button" id="apply">Apply</button>
+        </div>
+        <p id="promo-msg" role="status"></p>
+        <dl class="cart-lines">
+          <div><dt>Subtotal</dt><dd id="subtotal"></dd></div>
+          <div><dt>Booking Fee</dt><dd id="fee"></dd></div>
+          <div class="cart-discount"><dt>Discount</dt><dd id="discount"></dd></div>
+        </dl>
+        <dl class="cart-total"><dt>Total</dt><dd id="total"></dd></dl>
+        <a class="cart-checkout" id="checkout" href="confirmation.html">Proceed to Checkout</a>
+      </aside>
+    </div>
+  </main>
+  <script src="../js/api.js"></script>
+  <script src="../js/cart.js"></script>
+</body>
+</html>

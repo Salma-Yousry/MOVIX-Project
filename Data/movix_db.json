@@ -1,0 +1,4662 @@
+{
+  "movies": [
+    {
+      "id": "1003596",
+      "title": "Avengers: Doomsday",
+      "titleAr": null,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "language": "English",
+      "durationMinutes": 151,
+      "year": 2026,
+      "releaseDate": "2026-12-16",
+      "rating": 6.6,
+      "voteCount": 1530,
+      "audienceScore": 66,
+      "popularity": 1011.87,
+      "ageRating": "PG-13",
+      "format": "IMAX Laser",
+      "status": "now_showing",
+      "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "trailerUrl": null,
+      "director": "Anthony Russo, Joe Russo",
+      "cast": [
+        {
+          "name": "Robert Downey Jr.",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Chris Hemsworth",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Pedro Pascal",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "1170608",
+      "title": "Dune: Part Three",
+      "titleAr": null,
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Action"
+      ],
+      "language": "English",
+      "durationMinutes": 151,
+      "year": 2026,
+      "releaseDate": "2026-12-15",
+      "rating": 7.4,
+      "voteCount": 890,
+      "audienceScore": 74,
+      "popularity": 315.44,
+      "ageRating": "PG-13",
+      "format": "Dolby Cinema",
+      "status": "now_showing",
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "trailerUrl": null,
+      "director": "Denis Villeneuve",
+      "cast": [
+        {
+          "name": "Timothée Chalamet",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Zendaya",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Florence Pugh",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "1620334",
+      "title": "Revenge",
+      "titleAr": null,
+      "genres": [
+        "Comedy",
+        "Thriller",
+        "Crime"
+      ],
+      "language": "Polish",
+      "durationMinutes": null,
+      "year": 2026,
+      "releaseDate": "2026-12-23",
+      "rating": 4.6,
+      "voteCount": 13,
+      "audienceScore": 46,
+      "popularity": 347.8,
+      "ageRating": null,
+      "format": "Standard",
+      "status": "now_showing",
+      "overview": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
+      "trailerUrl": null,
+      "director": null,
+      "cast": []
+    },
+    {
+      "id": "969681",
+      "title": "Spider-Man: Brand New Day",
+      "titleAr": null,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "language": "English",
+      "durationMinutes": 150,
+      "year": 2026,
+      "releaseDate": "2026-07-29",
+      "rating": 8.4,
+      "voteCount": 7942,
+      "audienceScore": 84,
+      "popularity": 254.99,
+      "ageRating": "PG-13",
+      "format": "4DX",
+      "status": "now_showing",
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him sparks a change in Peter Parker he may not have the power to control.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "trailerUrl": null,
+      "director": "Destin Daniel Cretton",
+      "cast": [
+        {
+          "name": "Tom Holland",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Zendaya",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Jacob Batalon",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "1457866",
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "titleAr": null,
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "language": "English",
+      "durationMinutes": null,
+      "year": 2026,
+      "releaseDate": "2026-11-24",
+      "rating": 7.4,
+      "voteCount": 414,
+      "audienceScore": 74,
+      "popularity": 239.99,
+      "ageRating": null,
+      "format": "IMAX Laser",
+      "status": "now_showing",
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "trailerUrl": null,
+      "director": "David Fincher",
+      "cast": [
+        {
+          "name": "Brad Pitt",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "1145110",
+      "title": "King",
+      "titleAr": null,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "language": "Hindi",
+      "durationMinutes": null,
+      "year": 2026,
+      "releaseDate": "2026-12-23",
+      "rating": 5.9,
+      "voteCount": 19,
+      "audienceScore": 59,
+      "popularity": 192.92,
+      "ageRating": null,
+      "format": "Dolby Cinema",
+      "status": "now_showing",
+      "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with a young woman seeking vengeance.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "trailerUrl": null,
+      "director": "Siddharth Anand",
+      "cast": [
+        {
+          "name": "Shah Rukh Khan",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Suhana Khan",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "771",
+      "title": "Home Alone",
+      "titleAr": null,
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "language": "English",
+      "durationMinutes": 103,
+      "year": 1990,
+      "releaseDate": "1990-11-16",
+      "rating": 7.5,
+      "voteCount": 13520,
+      "audienceScore": 75,
+      "popularity": 181.29,
+      "ageRating": "PG",
+      "format": "Standard",
+      "status": "now_showing",
+      "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+      "trailerUrl": null,
+      "director": "Chris Columbus",
+      "cast": [
+        {
+          "name": "Macaulay Culkin",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Joe Pesci",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Daniel Stern",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "940009",
+      "title": "Ray Gunn",
+      "titleAr": null,
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
+      ],
+      "language": "English",
+      "durationMinutes": null,
+      "year": 2026,
+      "releaseDate": "2026-12-02",
+      "rating": 7.9,
+      "voteCount": 474,
+      "audienceScore": 79,
+      "popularity": 155.75,
+      "ageRating": null,
+      "format": "4DX",
+      "status": "now_showing",
+      "overview": "In Metropia, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+      "trailerUrl": null,
+      "director": "Brad Bird",
+      "cast": [
+        {
+          "name": "Sam Rockwell",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Scarlett Johansson",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "1368337",
+      "title": "The Odyssey",
+      "titleAr": null,
+      "genres": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "language": "English",
+      "durationMinutes": 172,
+      "year": 2026,
+      "releaseDate": "2026-07-15",
+      "rating": 8.0,
+      "voteCount": 6402,
+      "audienceScore": 80,
+      "popularity": 165.78,
+      "ageRating": "R",
+      "format": "IMAX Laser",
+      "status": "now_showing",
+      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+      "trailerUrl": null,
+      "director": "Christopher Nolan",
+      "cast": [
+        {
+          "name": "Matt Damon",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Anne Hathaway",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Tom Holland",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "1260649",
+      "title": "Jumanji: Open World",
+      "titleAr": null,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Action"
+      ],
+      "language": "English",
+      "durationMinutes": 126,
+      "year": 2026,
+      "releaseDate": "2026-12-23",
+      "rating": 6.9,
+      "voteCount": 91,
+      "audienceScore": 69,
+      "popularity": 190.35,
+      "ageRating": "PG-13",
+      "format": "Dolby Cinema",
+      "status": "now_showing",
+      "overview": "This time the game comes home, as Jumanji breaks free of its console and unleashes its chaos into our world.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "trailerUrl": null,
+      "director": "Jake Kasdan",
+      "cast": [
+        {
+          "name": "Dwayne Johnson",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Jack Black",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Kevin Hart",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Karen Gillan",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "1562642",
+      "title": "Ghost Soldier",
+      "titleAr": null,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "durationMinutes": null,
+      "year": 2026,
+      "releaseDate": "2026-11-04",
+      "rating": 7.7,
+      "voteCount": 160,
+      "audienceScore": 77,
+      "popularity": 194.4,
+      "ageRating": null,
+      "format": "Standard",
+      "status": "now_showing",
+      "overview": "A former Special Forces soldier living off the grid wages a one-man war when a foreign corporation moves to seize his neighbors' land.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+      "trailerUrl": null,
+      "director": null,
+      "cast": []
+    },
+    {
+      "id": "1623160",
+      "title": "Proxies",
+      "titleAr": null,
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Crime"
+      ],
+      "language": "Spanish",
+      "durationMinutes": null,
+      "year": 2026,
+      "releaseDate": "2026-12-11",
+      "rating": 7.8,
+      "voteCount": 432,
+      "audienceScore": 78,
+      "popularity": 136.79,
+      "ageRating": null,
+      "format": "4DX",
+      "status": "now_showing",
+      "overview": "A man walks into a police station with a confession that sets off a twisted game connected to an impossible murder.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "trailerUrl": null,
+      "director": null,
+      "cast": []
+    },
+    {
+      "id": "693134",
+      "title": "Dune: Part Two",
+      "titleAr": null,
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "language": "English",
+      "durationMinutes": 166,
+      "year": 2024,
+      "releaseDate": "2024-02-27",
+      "rating": 8.1,
+      "voteCount": 9505,
+      "audienceScore": 81,
+      "popularity": 143.91,
+      "ageRating": "PG-13",
+      "format": "IMAX Laser",
+      "status": "now_showing",
+      "overview": "Paul Atreides unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+      "trailerUrl": null,
+      "director": "Denis Villeneuve",
+      "cast": [
+        {
+          "name": "Timothée Chalamet",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Zendaya",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Rebecca Ferguson",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "1300968",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "titleAr": null,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "language": "English",
+      "durationMinutes": null,
+      "year": 2026,
+      "releaseDate": "2026-11-18",
+      "rating": 7.6,
+      "voteCount": 832,
+      "audienceScore": 76,
+      "popularity": 129.22,
+      "ageRating": null,
+      "format": "Dolby Cinema",
+      "status": "now_showing",
+      "overview": "Return to the world of Panem on the morning of the reaping of the 50th Hunger Games.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "trailerUrl": null,
+      "director": "Francis Lawrence",
+      "cast": [
+        {
+          "name": "Joseph Zada",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Whitney Peak",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "1567605",
+      "title": "Ebenezer",
+      "titleAr": null,
+      "genres": [
+        "Fantasy",
+        "Comedy"
+      ],
+      "language": "English",
+      "durationMinutes": null,
+      "year": 2026,
+      "releaseDate": "2026-11-11",
+      "rating": 7.5,
+      "voteCount": 431,
+      "audienceScore": 75,
+      "popularity": 125.55,
+      "ageRating": null,
+      "format": "Standard",
+      "status": "now_showing",
+      "overview": "An elderly miser embarks on a supernatural journey that forces him to confront his past and fight for a second chance.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "trailerUrl": null,
+      "director": "Ti West",
+      "cast": [
+        {
+          "name": "Johnny Depp",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "438631",
+      "title": "Dune",
+      "titleAr": null,
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "language": "English",
+      "durationMinutes": 155,
+      "year": 2021,
+      "releaseDate": "2021-09-15",
+      "rating": 7.8,
+      "voteCount": 16504,
+      "audienceScore": 78,
+      "popularity": 120.25,
+      "ageRating": "PG-13",
+      "format": "4DX",
+      "status": "now_showing",
+      "overview": "Paul Atreides must travel to the most dangerous planet in the universe to ensure the future of his family and his people.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+      "trailerUrl": null,
+      "director": "Denis Villeneuve",
+      "cast": [
+        {
+          "name": "Timothée Chalamet",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Rebecca Ferguson",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Oscar Isaac",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "755898",
+      "title": "War of the Worlds",
+      "titleAr": null,
+      "genres": [
+        "Science Fiction",
+        "Thriller"
+      ],
+      "language": "English",
+      "durationMinutes": 91,
+      "year": 2025,
+      "releaseDate": "2025-07-29",
+      "rating": 4.0,
+      "voteCount": 1265,
+      "audienceScore": 40,
+      "popularity": 114.7,
+      "ageRating": "PG-13",
+      "format": "IMAX Laser",
+      "status": "now_showing",
+      "overview": "A Homeland Security analyst is led by an unknown attack to question whether the government is hiding something.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/yvirUYrva23IudARHn3mMGVxWqM.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
+      "trailerUrl": null,
+      "director": "Rich Lee",
+      "cast": [
+        {
+          "name": "Ice Cube",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Eva Longoria",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "671",
+      "title": "Harry Potter and the Philosopher's Stone",
+      "titleAr": null,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "language": "English",
+      "durationMinutes": 152,
+      "year": 2001,
+      "releaseDate": "2001-11-16",
+      "rating": 7.9,
+      "voteCount": 30938,
+      "audienceScore": 79,
+      "popularity": 124.51,
+      "ageRating": "PG",
+      "format": "Dolby Cinema",
+      "status": "now_showing",
+      "overview": "On his 11th birthday, Harry Potter learns he is a wizard with a place waiting for him at Hogwarts.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "trailerUrl": null,
+      "director": "Chris Columbus",
+      "cast": [
+        {
+          "name": "Daniel Radcliffe",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Rupert Grint",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Emma Watson",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "1421903",
+      "title": "Werwulf",
+      "titleAr": null,
+      "genres": [
+        "Horror"
+      ],
+      "language": "English",
+      "durationMinutes": null,
+      "year": 2026,
+      "releaseDate": "2026-12-24",
+      "rating": 7.6,
+      "voteCount": 39,
+      "audienceScore": 76,
+      "popularity": 101.81,
+      "ageRating": null,
+      "format": "Standard",
+      "status": "now_showing",
+      "overview": "In medieval England, a peasant cursed to become a werewolf struggles to protect his family and his soul.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "trailerUrl": null,
+      "director": "Robert Eggers",
+      "cast": [
+        {
+          "name": "Aaron Taylor-Johnson",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Lily-Rose Depp",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "1003598",
+      "title": "Avengers: Secret Wars",
+      "titleAr": null,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "language": "English",
+      "durationMinutes": null,
+      "year": 2027,
+      "releaseDate": "2027-12-15",
+      "rating": null,
+      "voteCount": 0,
+      "audienceScore": null,
+      "popularity": 88.92,
+      "ageRating": null,
+      "format": "IMAX Laser",
+      "status": "coming_soon",
+      "overview": "The finale of the Multiverse Saga. Plot to be announced.",
+      "overviewAr": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/rytc6Lf4447C0CDncwFa4gxe0vY.jpg",
+      "trailerUrl": null,
+      "director": "Anthony Russo, Joe Russo",
+      "cast": []
+    },
+    {
+      "id": "517814",
+      "title": "Capernaum",
+      "titleAr": "كفرناحوم",
+      "genres": [
+        "Drama"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2018,
+      "releaseDate": "2018-09-20",
+      "rating": 8.1,
+      "voteCount": 2111,
+      "audienceScore": 81,
+      "popularity": 6.34,
+      "ageRating": null,
+      "format": "4DX",
+      "status": "now_showing",
+      "overview": "A 12-year-old boy struggling to survive on the streets of Beirut sues his parents for bringing him into an unjust world.",
+      "overviewAr": "زين، صبي يبلغ من العمر 12 عامًا يسعى للبقاء على قيد الحياة في شوارع بيروت، يقاضي والديه لأنهما جلباه إلى عالم غير عادل.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/dQWfLmt9aU6Xe6yNPmEZJoLOPxX.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/sEW8q9al73rtow257dXAusD9yS7.jpg",
+      "trailerUrl": null,
+      "director": "Nadine Labaki",
+      "cast": [
+        {
+          "name": "Zain Al Rafeea",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "1580353",
+      "title": "Hostage",
+      "titleAr": "رهين",
+      "genres": [
+        "Comedy"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2025,
+      "releaseDate": "2025-12-06",
+      "rating": 6.4,
+      "voteCount": 11,
+      "audienceScore": 64,
+      "popularity": 7.04,
+      "ageRating": null,
+      "format": "IMAX Laser",
+      "status": "now_showing",
+      "overview": "A failed, broke businessman comes up with a reckless plan to pay his debts: kidnapping his own father.",
+      "overviewAr": "حين يقرر رجل أعمال فاشل وأب مفلس سداد ديونه، يبتكر خطة متهورة ويختطف والده بنفسه.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/eU1iuYCeba88kNYv9KxOFqBE3io.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/Ae00E0rpUIihDrJ1C0HvhufYa5d.jpg",
+      "trailerUrl": null,
+      "director": null,
+      "cast": []
+    },
+    {
+      "id": "1480382",
+      "title": "The Voice of Hind Rajab",
+      "titleAr": "صوت هند رجب",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2025,
+      "releaseDate": "2025-09-10",
+      "rating": 8.1,
+      "voteCount": 417,
+      "audienceScore": 81,
+      "popularity": 5.81,
+      "ageRating": null,
+      "format": "Dolby Cinema",
+      "status": "now_showing",
+      "overview": "Built around real audio recordings, the film follows the last calls for help of a Palestinian child.",
+      "overviewAr": "باستخدام تسجيلات صوتية حقيقية، تقدم كوثر بن هنية عملا عن صرخات الاستغاثة الأخيرة لطفلة فلسطينية.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/ms7bBOQ4HD5txJuGItSNKyXGsxE.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/nBraEAWIC4DMf5lybx8fNiidtW3.jpg",
+      "trailerUrl": null,
+      "director": "Kaouther Ben Hania",
+      "cast": []
+    },
+    {
+      "id": "1316427",
+      "title": "7 Dogs",
+      "titleAr": "الكلاب السبعة",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2026,
+      "releaseDate": "2026-05-27",
+      "rating": 5.4,
+      "voteCount": 21,
+      "audienceScore": 54,
+      "popularity": 5.52,
+      "ageRating": null,
+      "format": "Standard",
+      "status": "now_showing",
+      "overview": "An Interpol agent is forced to team up with a member of the Seven Dogs gang to fight the drug trade.",
+      "overviewAr": "يضطر عميل الإنتربول خالد العزازي للتعاون مع أحد أعضاء عصابة الكلاب السبعة في مهمة لمكافحة تجارة المخدرات.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/sqtFKaktHBb52pR3jygsjDAPJ1o.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
+      "trailerUrl": null,
+      "director": null,
+      "cast": []
+    },
+    {
+      "id": "1220566",
+      "title": "Eagles of the Republic",
+      "titleAr": "نسور الجمهورية",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2025,
+      "releaseDate": "2025-09-19",
+      "rating": 6.9,
+      "voteCount": 85,
+      "audienceScore": 69,
+      "popularity": 5.53,
+      "ageRating": null,
+      "format": "4DX",
+      "status": "now_showing",
+      "overview": "A famous Egyptian actor is pressured into starring in a film about the country's president.",
+      "overviewAr": "ممثل مصري شهير يتعرض لضغوط لبطولة فيلم عن رئيس الجمهورية.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/1AGWpVpJNKx8d2R8OvVfHxuk3l9.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/84DgFoFDppvf3i5MKZzOctx9HFz.jpg",
+      "trailerUrl": null,
+      "director": "Tarik Saleh",
+      "cast": []
+    },
+    {
+      "id": "1219620",
+      "title": "All That's Left of You",
+      "titleAr": "اللي باقي منك",
+      "genres": [
+        "Drama"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2025,
+      "releaseDate": "2025-09-25",
+      "rating": 7.9,
+      "voteCount": 88,
+      "audienceScore": 79,
+      "popularity": 5.35,
+      "ageRating": null,
+      "format": "IMAX Laser",
+      "status": "now_showing",
+      "overview": "The story of one Palestinian family across three generations.",
+      "overviewAr": "حكاية عائلة فلسطينية عبر ثلاثة أجيال.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/nfEgEjPJWxcAjOQukOhFE0Mpsaz.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/gRMJQCyl6T2kFJlqRm3Gpo6HP0i.jpg",
+      "trailerUrl": null,
+      "director": "Cherien Dabis",
+      "cast": []
+    },
+    {
+      "id": "1102935",
+      "title": "The Matchmaker",
+      "titleAr": "الخطابة",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2023,
+      "releaseDate": "2023-04-27",
+      "rating": 5.4,
+      "voteCount": 15,
+      "audienceScore": 54,
+      "popularity": 4.06,
+      "ageRating": null,
+      "format": "Dolby Cinema",
+      "status": "now_showing",
+      "overview": "An employee infatuated with his trainee follows her to a desert resort ruled by strange forces.",
+      "overviewAr": "يقع موظف في شباك متدربته ويتبعها إلى منتجع صحراوي تجتاحه قوى غريبة.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/53h5Z8ll4ahF08CQcZvDeRVGyvw.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/nWDnVpWGmBp15sdGNtFV1HBpBE4.jpg",
+      "trailerUrl": null,
+      "director": null,
+      "cast": []
+    },
+    {
+      "id": "445239",
+      "title": "Abu Shanab",
+      "titleAr": "أبو شنب",
+      "genres": [
+        "Comedy"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2016,
+      "releaseDate": "2016-07-06",
+      "rating": 5.4,
+      "voteCount": 18,
+      "audienceScore": 54,
+      "popularity": 3.53,
+      "ageRating": null,
+      "format": "Standard",
+      "status": "now_showing",
+      "overview": "A policewoman stuck in a desk job fights for the chance to take on tough missions.",
+      "overviewAr": "ضابطة شرطة تعمل في وظيفة إدارية وتسعى بشتى الطرق للعمل في مهمات صعبة.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/y2CjiMwX2Aa3JqMKyb1uY6xN64v.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/8mesfWCNQbIhvw2sQNAefMfb6O8.jpg",
+      "trailerUrl": null,
+      "director": null,
+      "cast": [
+        {
+          "name": "Yasmine Abdulaziz",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Dhafer L'Abidine",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "1232493",
+      "title": "No Other Land",
+      "titleAr": "لا أرض أخرى",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2024,
+      "releaseDate": "2024-11-01",
+      "rating": 8.0,
+      "voteCount": 374,
+      "audienceScore": 80,
+      "popularity": 4.12,
+      "ageRating": null,
+      "format": "4DX",
+      "status": "now_showing",
+      "overview": "A Palestinian-Israeli collective documents the destruction of Masafer Yatta and an alliance between two journalists and activists.",
+      "overviewAr": "يوثق الفيلم تدمير مسافر يطا في الضفة الغربية المحتلة والتحالف بين الناشط باسل والصحفي يوفال.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/yy01VhZJ0EXnAzaUZ6cIaG7QCQU.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/bBleQSVXH97a0G2oF9MDAYCOlLG.jpg",
+      "trailerUrl": null,
+      "director": null,
+      "cast": []
+    },
+    {
+      "id": "515224",
+      "title": "Diamond Dust",
+      "titleAr": "تراب الماس",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Drama"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2018,
+      "releaseDate": "2018-08-16",
+      "rating": 7.6,
+      "voteCount": 58,
+      "audienceScore": 76,
+      "popularity": 3.79,
+      "ageRating": null,
+      "format": "IMAX Laser",
+      "status": "now_showing",
+      "overview": "A pharmacist's life changes forever after a mysterious murder opens up a grim world of crime.",
+      "overviewAr": "يعمل طه صيدلانيًا، وعندما تحدث جريمة قتل غامضة يتغير عالمه إلى الأبد.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/2R7XkEk15ZYrS4uaP8zYm4RZfsE.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/xjRtu8lwnLTZp0oM8cvf5GuM1fo.jpg",
+      "trailerUrl": null,
+      "director": "Marwan Hamed",
+      "cast": [
+        {
+          "name": "Asser Yassin",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Menna Shalabi",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "1827673",
+      "title": "The Watchful Eyes: Al-Sas",
+      "titleAr": "العيون الساهرة: السّاس",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Action"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2026,
+      "releaseDate": "2026-12-03",
+      "rating": null,
+      "voteCount": 0,
+      "audienceScore": null,
+      "popularity": 3.8,
+      "ageRating": null,
+      "format": "Dolby Cinema",
+      "status": "now_showing",
+      "overview": "A grieving detective races against time to recover a missing girl and uncovers a world of drug trafficking.",
+      "overviewAr": "تختفي جوهرة في قلب الرياض، ويتولى قضيتها محقق ما زال يحمل فقد ابنه.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/9WuNpIJwrm7F8C0wCxXzSPcAABM.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/4WQwg6LfqhH6vTQpgDIadPaKHrA.jpg",
+      "trailerUrl": null,
+      "director": null,
+      "cast": []
+    },
+    {
+      "id": "960622",
+      "title": "A Zombie Next to Me",
+      "titleAr": "زومبي على جنبي",
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2022,
+      "releaseDate": "2022-05-02",
+      "rating": 4.0,
+      "voteCount": 4,
+      "audienceScore": 40,
+      "popularity": 3.27,
+      "ageRating": null,
+      "format": "Standard",
+      "status": "now_showing",
+      "overview": "A mahraganat singer and his lyricist friend run into a string of comic situations.",
+      "overviewAr": "مطرب في فرقة شعبية وصديقه الشاعر يمران بالعديد من المواقف الطريفة.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/xqoubLur5xjUMLkPMQSr9f2qiBd.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/81KWH2wQHkVycD9NmR4ayXlKeXx.jpg",
+      "trailerUrl": null,
+      "director": null,
+      "cast": []
+    },
+    {
+      "id": "1193128",
+      "title": "The Strangers' Case",
+      "titleAr": "قضية الغرباء",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2025,
+      "releaseDate": "2025-12-31",
+      "rating": 6.8,
+      "voteCount": 51,
+      "audienceScore": 68,
+      "popularity": 3.27,
+      "ageRating": null,
+      "format": "4DX",
+      "status": "now_showing",
+      "overview": "Lives intertwine as a family's flight from Syria unfolds.",
+      "overviewAr": "تتشابك المصائر خلال رحلة نزوح أسرة من سوريا.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/AlM8CUq1tlhZ0t4k6OhOWJhLVwO.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/yTYbKHC3f32iCNvdfvGblnPvJ6U.jpg",
+      "trailerUrl": null,
+      "director": "Brandt Andersen",
+      "cast": []
+    },
+    {
+      "id": "84250",
+      "title": "Molasses",
+      "titleAr": "عسل أسود",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2010,
+      "releaseDate": "2010-05-25",
+      "rating": 7.5,
+      "voteCount": 103,
+      "audienceScore": 75,
+      "popularity": 3.29,
+      "ageRating": null,
+      "format": "IMAX Laser",
+      "status": "now_showing",
+      "overview": "After a long absence, a young Egyptian with US citizenship returns home and finds a reality unlike his memories.",
+      "overviewAr": "بعد غياب طويل يعود شاب مصري يحمل الجنسية الأمريكية إلى وطنه فيكتشف واقعًا مختلفًا عما تخيله.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/7IRqRKyPth00lITljHES4zAsdyk.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/fiXkW2f7HzkjrelKnkqwtpeROVU.jpg",
+      "trailerUrl": null,
+      "director": "Khaled Marei",
+      "cast": [
+        {
+          "name": "Ahmed Helmy",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "1702665",
+      "title": "Hell of the Passersby",
+      "titleAr": "جحيم العابرين",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2026,
+      "releaseDate": "2026-11-19",
+      "rating": 8.5,
+      "voteCount": 2,
+      "audienceScore": 85,
+      "popularity": 3.37,
+      "ageRating": null,
+      "format": "Dolby Cinema",
+      "status": "now_showing",
+      "overview": "A woman driving alone on a remote mountain road offers a stranger a lift and the trip turns into a nightmare.",
+      "overviewAr": "فتاة تسافر بمفردها على طريق جبلي منعزل تساعد شابًا غريبًا فتتحول الرحلة إلى مواجهة مرعبة.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/oYu337ZCRCpg3g5wdzoixJqunkp.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/ad1AoWcd42SYBXC3cVuDvuJeDWj.jpg",
+      "trailerUrl": null,
+      "director": null,
+      "cast": []
+    },
+    {
+      "id": "1658555",
+      "title": "Hadouta",
+      "titleAr": "حدوتة",
+      "genres": [
+        "Crime",
+        "Comedy",
+        "Drama"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2026,
+      "releaseDate": "2026-11-11",
+      "rating": 8.1,
+      "voteCount": 14,
+      "audienceScore": 81,
+      "popularity": 3.1,
+      "ageRating": null,
+      "format": "Standard",
+      "status": "now_showing",
+      "overview": "A thug who forgets where he hid a kidnapped witness turns to a hypnotherapist and must face his past.",
+      "overviewAr": "بلطجي ينسى مكان إخفاء شاهد اختطفه فيستعين بأخصائية تنويم مغناطيسي.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/i54jDaO9aFr7eAVMv02lnaPXvN4.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/x4wQePzvBw1eJjWHOk6PUZBch7N.jpg",
+      "trailerUrl": null,
+      "director": null,
+      "cast": []
+    },
+    {
+      "id": "521784",
+      "title": "Karmouz War",
+      "titleAr": "حرب كرموز",
+      "genres": [
+        "Action",
+        "War",
+        "Drama"
+      ],
+      "language": "Arabic",
+      "durationMinutes": null,
+      "year": 2018,
+      "releaseDate": "2018-06-15",
+      "rating": 5.8,
+      "voteCount": 60,
+      "audienceScore": 58,
+      "popularity": 3.3,
+      "ageRating": null,
+      "format": "4DX",
+      "status": "now_showing",
+      "overview": "In 1940s Egypt, a police general refuses to hand a British soldier to the occupying army, and his station is besieged.",
+      "overviewAr": "خلال فترة الأربعينات يرفض رئيس قسم شرطة كرموز تسليم جندي إنجليزي فتتم محاصرة القسم.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/kqdDOLFyZ8I5nAD5j6yuU8NT9Jg.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/pRqhQDwgopatTHAxdkH4xiCMDag.jpg",
+      "trailerUrl": null,
+      "director": null,
+      "cast": []
+    }
+  ],
+    "banners": [
+    {
+      "id": "1",
+      "movieId": "671",
+      "badge": "NOW IN DOLBY CINEMA",
+      "title": "Harry Potter and the Philosopher's Stone",
+      "description": "On his 11th birthday, Harry Potter learns he is a wizard with a place waiting for him at Hogwarts.",
+      "imageUrl": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg"
+    },
+    {
+      "id": "2",
+      "movieId": "771",
+      "badge": "NOW SHOWING",
+      "title": "Home Alone",
+      "description": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind.",
+      "imageUrl": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
+    },
+    {
+      "id": "3",
+      "movieId": "969681",
+      "badge": "NOW IN 4DX",
+      "title": "Spider-Man: Brand New Day",
+      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him sparks a change in Peter Parker he may not have the power to control.",
+      "imageUrl": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
+    },
+    {
+      "id": "4",
+      "movieId": "1003596",
+      "badge": "NOW IN IMAX LASER",
+      "title": "Avengers: Doomsday",
+      "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "imageUrl": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "All Films"
+    },
+    {
+      "id": "2",
+      "name": "IMAX Laser"
+    },
+    {
+      "id": "3",
+      "name": "Dolby Cinema"
+    },
+    {
+      "id": "4",
+      "name": "4DX"
+    },
+    {
+      "id": "5",
+      "name": "Standard"
+    },
+    {
+      "id": "6",
+      "name": "Arabic"
+    },
+    {
+      "id": "7",
+      "name": "English"
+    },
+    {
+      "id": "8",
+      "name": "Action"
+    },
+    {
+      "id": "9",
+      "name": "Adventure"
+    },
+    {
+      "id": "10",
+      "name": "Animation"
+    },
+    {
+      "id": "11",
+      "name": "Comedy"
+    },
+    {
+      "id": "12",
+      "name": "Crime"
+    },
+    {
+      "id": "13",
+      "name": "Documentary"
+    },
+    {
+      "id": "14",
+      "name": "Drama"
+    },
+    {
+      "id": "15",
+      "name": "Family"
+    },
+    {
+      "id": "16",
+      "name": "Fantasy"
+    },
+    {
+      "id": "17",
+      "name": "History"
+    },
+    {
+      "id": "18",
+      "name": "Horror"
+    },
+    {
+      "id": "19",
+      "name": "Mystery"
+    },
+    {
+      "id": "20",
+      "name": "Science Fiction"
+    },
+    {
+      "id": "21",
+      "name": "Thriller"
+    },
+    {
+      "id": "22",
+      "name": "War"
+    }
+  ],
+      "offers": [
+    {
+      "id": "1",
+      "code": "MOVIX20",
+      "title": "20% Off IMAX Laser & Dolby Pairings",
+      "discountPercent": 20,
+      "minSeats": 2,
+      "formats": ["IMAX Laser", "Dolby Cinema"],
+      "eveningOnly": true,
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "active": true
+    },
+    {
+      "id": "2",
+      "code": "MOVIX25",
+      "title": "25% Off All Formats",
+      "discountPercent": 25,
+      "minSeats": 2,
+      "formats": ["IMAX Laser", "Dolby Cinema", "4DX", "Standard"],
+      "eveningOnly": false,
+      "startDate": "2026-12-28",
+      "endDate": "2027-01-31",
+      "active": true
+    },
+    {
+      "id": "3",
+      "code": "MOVIX30",
+      "title": "30% Off Group Bookings",
+      "discountPercent": 30,
+      "minSeats": 4,
+      "formats": ["IMAX Laser", "Dolby Cinema", "4DX", "Standard"],
+      "eveningOnly": false,
+      "startDate": "2026-12-28",
+      "endDate": "2027-01-31",
+      "active": true
+    },
+    {
+      "id": "4",
+      "code": "MOVIX15",
+      "title": "15% Off 4DX & Standard",
+      "discountPercent": 15,
+      "minSeats": 1,
+      "formats": ["4DX", "Standard"],
+      "eveningOnly": false,
+      "startDate": "2026-12-28",
+      "endDate": "2027-01-31",
+      "active": true
+    }
+  ],
+  "branches": [
+    {
+      "id": "1",
+      "name": "MOVIX Grand Flagship",
+      "area": "Downtown"
+    }
+  ],
+  "halls": [
+    {
+      "id": "1",
+      "branchId": "1",
+      "name": "Hall 1",
+      "screen": "IMAX Laser",
+      "rows": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "seatsPerRow": 10,
+      "aisleAfter": 5
+    },
+    {
+      "id": "2",
+      "branchId": "1",
+      "name": "Hall 2",
+      "screen": "Dolby Cinema",
+      "rows": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "seatsPerRow": 10,
+      "aisleAfter": 5
+    },
+    {
+      "id": "3",
+      "branchId": "1",
+      "name": "Hall 3",
+      "screen": "Standard",
+      "rows": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "seatsPerRow": 10,
+      "aisleAfter": 5
+    },
+    {
+      "id": "4",
+      "branchId": "1",
+      "name": "Hall 4",
+      "screen": "4DX",
+      "rows": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "seatsPerRow": 10,
+      "aisleAfter": 5
+    }
+  ],
+  "showtimes": [
+    {
+      "id": "1",
+      "movieId": "1003596",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-28",
+      "time": "09:45",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "2",
+      "movieId": "1580353",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-28",
+      "time": "13:00",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "3",
+      "movieId": "1457866",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-28",
+      "time": "16:15",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "4",
+      "movieId": "1219620",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-28",
+      "time": "19:30",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "5",
+      "movieId": "1368337",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-28",
+      "time": "22:45",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "6",
+      "movieId": "515224",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-29",
+      "time": "09:45",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "7",
+      "movieId": "693134",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-29",
+      "time": "13:00",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "8",
+      "movieId": "84250",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-29",
+      "time": "16:15",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "9",
+      "movieId": "755898",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-29",
+      "time": "19:30",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "10",
+      "movieId": "1003596",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-29",
+      "time": "22:45",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "11",
+      "movieId": "1580353",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-30",
+      "time": "09:45",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "12",
+      "movieId": "1457866",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-30",
+      "time": "13:00",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "13",
+      "movieId": "1219620",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-30",
+      "time": "16:15",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "14",
+      "movieId": "1368337",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-30",
+      "time": "19:30",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "15",
+      "movieId": "515224",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-30",
+      "time": "22:45",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "16",
+      "movieId": "693134",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-31",
+      "time": "09:45",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "17",
+      "movieId": "84250",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-31",
+      "time": "13:00",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "18",
+      "movieId": "755898",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-31",
+      "time": "16:15",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "19",
+      "movieId": "1003596",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-31",
+      "time": "19:30",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "20",
+      "movieId": "1580353",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2026-12-31",
+      "time": "22:45",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "21",
+      "movieId": "1457866",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2027-01-01",
+      "time": "09:45",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "22",
+      "movieId": "1219620",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2027-01-01",
+      "time": "13:00",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "23",
+      "movieId": "1368337",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2027-01-01",
+      "time": "16:15",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "24",
+      "movieId": "515224",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2027-01-01",
+      "time": "19:30",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "25",
+      "movieId": "693134",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2027-01-01",
+      "time": "22:45",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "26",
+      "movieId": "84250",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2027-01-02",
+      "time": "09:45",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "27",
+      "movieId": "755898",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2027-01-02",
+      "time": "13:00",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "28",
+      "movieId": "1003596",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2027-01-02",
+      "time": "16:15",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "29",
+      "movieId": "1580353",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2027-01-02",
+      "time": "19:30",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "30",
+      "movieId": "1457866",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2027-01-02",
+      "time": "22:45",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "31",
+      "movieId": "1219620",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2027-01-03",
+      "time": "09:45",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "32",
+      "movieId": "1368337",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2027-01-03",
+      "time": "13:00",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "33",
+      "movieId": "515224",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2027-01-03",
+      "time": "16:15",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "34",
+      "movieId": "693134",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2027-01-03",
+      "time": "19:30",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "35",
+      "movieId": "84250",
+      "branchId": "1",
+      "hallId": "1",
+      "date": "2027-01-03",
+      "time": "22:45",
+      "format": "IMAX Laser",
+      "price": 21.5
+    },
+    {
+      "id": "36",
+      "movieId": "1170608",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-28",
+      "time": "09:45",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "37",
+      "movieId": "1480382",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-28",
+      "time": "13:00",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "38",
+      "movieId": "1145110",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-28",
+      "time": "16:15",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "39",
+      "movieId": "1102935",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-28",
+      "time": "19:30",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "40",
+      "movieId": "1260649",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-28",
+      "time": "22:45",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "41",
+      "movieId": "1827673",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-29",
+      "time": "09:45",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "42",
+      "movieId": "1300968",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-29",
+      "time": "13:00",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "43",
+      "movieId": "1702665",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-29",
+      "time": "16:15",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "44",
+      "movieId": "671",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-29",
+      "time": "19:30",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "45",
+      "movieId": "1170608",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-29",
+      "time": "22:45",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "46",
+      "movieId": "1480382",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-30",
+      "time": "09:45",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "47",
+      "movieId": "1145110",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-30",
+      "time": "13:00",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "48",
+      "movieId": "1102935",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-30",
+      "time": "16:15",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "49",
+      "movieId": "1260649",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-30",
+      "time": "19:30",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "50",
+      "movieId": "1827673",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-30",
+      "time": "22:45",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "51",
+      "movieId": "1300968",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-31",
+      "time": "09:45",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "52",
+      "movieId": "1702665",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-31",
+      "time": "13:00",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "53",
+      "movieId": "671",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-31",
+      "time": "16:15",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "54",
+      "movieId": "1170608",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-31",
+      "time": "19:30",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "55",
+      "movieId": "1480382",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2026-12-31",
+      "time": "22:45",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "56",
+      "movieId": "1145110",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2027-01-01",
+      "time": "09:45",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "57",
+      "movieId": "1102935",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2027-01-01",
+      "time": "13:00",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "58",
+      "movieId": "1260649",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2027-01-01",
+      "time": "16:15",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "59",
+      "movieId": "1827673",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2027-01-01",
+      "time": "19:30",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "60",
+      "movieId": "1300968",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2027-01-01",
+      "time": "22:45",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "61",
+      "movieId": "1702665",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2027-01-02",
+      "time": "09:45",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "62",
+      "movieId": "671",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2027-01-02",
+      "time": "13:00",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "63",
+      "movieId": "1170608",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2027-01-02",
+      "time": "16:15",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "64",
+      "movieId": "1480382",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2027-01-02",
+      "time": "19:30",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "65",
+      "movieId": "1145110",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2027-01-02",
+      "time": "22:45",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "66",
+      "movieId": "1102935",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2027-01-03",
+      "time": "09:45",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "67",
+      "movieId": "1260649",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2027-01-03",
+      "time": "13:00",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "68",
+      "movieId": "1827673",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2027-01-03",
+      "time": "16:15",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "69",
+      "movieId": "1300968",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2027-01-03",
+      "time": "19:30",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "70",
+      "movieId": "1702665",
+      "branchId": "1",
+      "hallId": "2",
+      "date": "2027-01-03",
+      "time": "22:45",
+      "format": "Dolby Cinema",
+      "price": 23
+    },
+    {
+      "id": "71",
+      "movieId": "1620334",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-28",
+      "time": "09:45",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "72",
+      "movieId": "1316427",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-28",
+      "time": "13:00",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "73",
+      "movieId": "771",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-28",
+      "time": "16:15",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "74",
+      "movieId": "445239",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-28",
+      "time": "19:30",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "75",
+      "movieId": "1562642",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-28",
+      "time": "22:45",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "76",
+      "movieId": "960622",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-29",
+      "time": "09:45",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "77",
+      "movieId": "1567605",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-29",
+      "time": "13:00",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "78",
+      "movieId": "1658555",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-29",
+      "time": "16:15",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "79",
+      "movieId": "1421903",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-29",
+      "time": "19:30",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "80",
+      "movieId": "1620334",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-29",
+      "time": "22:45",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "81",
+      "movieId": "1316427",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-30",
+      "time": "09:45",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "82",
+      "movieId": "771",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-30",
+      "time": "13:00",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "83",
+      "movieId": "445239",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-30",
+      "time": "16:15",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "84",
+      "movieId": "1562642",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-30",
+      "time": "19:30",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "85",
+      "movieId": "960622",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-30",
+      "time": "22:45",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "86",
+      "movieId": "1567605",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-31",
+      "time": "09:45",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "87",
+      "movieId": "1658555",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-31",
+      "time": "13:00",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "88",
+      "movieId": "1421903",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-31",
+      "time": "16:15",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "89",
+      "movieId": "1620334",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-31",
+      "time": "19:30",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "90",
+      "movieId": "1316427",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2026-12-31",
+      "time": "22:45",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "91",
+      "movieId": "771",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2027-01-01",
+      "time": "09:45",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "92",
+      "movieId": "445239",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2027-01-01",
+      "time": "13:00",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "93",
+      "movieId": "1562642",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2027-01-01",
+      "time": "16:15",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "94",
+      "movieId": "960622",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2027-01-01",
+      "time": "19:30",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "95",
+      "movieId": "1567605",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2027-01-01",
+      "time": "22:45",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "96",
+      "movieId": "1658555",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2027-01-02",
+      "time": "09:45",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "97",
+      "movieId": "1421903",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2027-01-02",
+      "time": "13:00",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "98",
+      "movieId": "1620334",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2027-01-02",
+      "time": "16:15",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "99",
+      "movieId": "1316427",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2027-01-02",
+      "time": "19:30",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "100",
+      "movieId": "771",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2027-01-02",
+      "time": "22:45",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "101",
+      "movieId": "445239",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2027-01-03",
+      "time": "09:45",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "102",
+      "movieId": "1562642",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2027-01-03",
+      "time": "13:00",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "103",
+      "movieId": "960622",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2027-01-03",
+      "time": "16:15",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "104",
+      "movieId": "1567605",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2027-01-03",
+      "time": "19:30",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "105",
+      "movieId": "1658555",
+      "branchId": "1",
+      "hallId": "3",
+      "date": "2027-01-03",
+      "time": "22:45",
+      "format": "Standard",
+      "price": 15
+    },
+    {
+      "id": "106",
+      "movieId": "969681",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-28",
+      "time": "09:45",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "107",
+      "movieId": "517814",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-28",
+      "time": "13:00",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "108",
+      "movieId": "940009",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-28",
+      "time": "16:15",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "109",
+      "movieId": "1220566",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-28",
+      "time": "19:30",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "110",
+      "movieId": "1623160",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-28",
+      "time": "22:45",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "111",
+      "movieId": "1232493",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-29",
+      "time": "09:45",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "112",
+      "movieId": "438631",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-29",
+      "time": "13:00",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "113",
+      "movieId": "1193128",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-29",
+      "time": "16:15",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "114",
+      "movieId": "521784",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-29",
+      "time": "19:30",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "115",
+      "movieId": "969681",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-29",
+      "time": "22:45",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "116",
+      "movieId": "517814",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-30",
+      "time": "09:45",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "117",
+      "movieId": "940009",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-30",
+      "time": "13:00",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "118",
+      "movieId": "1220566",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-30",
+      "time": "16:15",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "119",
+      "movieId": "1623160",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-30",
+      "time": "19:30",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "120",
+      "movieId": "1232493",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-30",
+      "time": "22:45",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "121",
+      "movieId": "438631",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-31",
+      "time": "09:45",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "122",
+      "movieId": "1193128",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-31",
+      "time": "13:00",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "123",
+      "movieId": "521784",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-31",
+      "time": "16:15",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "124",
+      "movieId": "969681",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-31",
+      "time": "19:30",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "125",
+      "movieId": "517814",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2026-12-31",
+      "time": "22:45",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "126",
+      "movieId": "940009",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2027-01-01",
+      "time": "09:45",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "127",
+      "movieId": "1220566",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2027-01-01",
+      "time": "13:00",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "128",
+      "movieId": "1623160",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2027-01-01",
+      "time": "16:15",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "129",
+      "movieId": "1232493",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2027-01-01",
+      "time": "19:30",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "130",
+      "movieId": "438631",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2027-01-01",
+      "time": "22:45",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "131",
+      "movieId": "1193128",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2027-01-02",
+      "time": "09:45",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "132",
+      "movieId": "521784",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2027-01-02",
+      "time": "13:00",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "133",
+      "movieId": "969681",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2027-01-02",
+      "time": "16:15",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "134",
+      "movieId": "517814",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2027-01-02",
+      "time": "19:30",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "135",
+      "movieId": "940009",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2027-01-02",
+      "time": "22:45",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "136",
+      "movieId": "1220566",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2027-01-03",
+      "time": "09:45",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "137",
+      "movieId": "1623160",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2027-01-03",
+      "time": "13:00",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "138",
+      "movieId": "1232493",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2027-01-03",
+      "time": "16:15",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "139",
+      "movieId": "438631",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2027-01-03",
+      "time": "19:30",
+      "format": "4DX",
+      "price": 24
+    },
+    {
+      "id": "140",
+      "movieId": "1193128",
+      "branchId": "1",
+      "hallId": "4",
+      "date": "2027-01-03",
+      "time": "22:45",
+      "format": "4DX",
+      "price": 24
+    }
+  ],
+  "seatMaps": [
+    {
+      "id": "1",
+      "showtimeId": "1",
+      "occupied": [
+        "A4",
+        "A5",
+        "A10",
+        "C1",
+        "C8",
+        "E6"
+      ]
+    },
+    {
+      "id": "2",
+      "showtimeId": "2",
+      "occupied": [
+        "A4",
+        "A7",
+        "C6",
+        "D9",
+        "E2",
+        "F7"
+      ]
+    },
+    {
+      "id": "3",
+      "showtimeId": "3",
+      "occupied": [
+        "A3",
+        "A6",
+        "B4",
+        "C9",
+        "C10",
+        "D7"
+      ]
+    },
+    {
+      "id": "4",
+      "showtimeId": "4",
+      "occupied": [
+        "A4",
+        "A5",
+        "A6",
+        "B6",
+        "C10",
+        "D5",
+        "D6",
+        "D10"
+      ]
+    },
+    {
+      "id": "5",
+      "showtimeId": "5",
+      "occupied": [
+        "A8",
+        "B5",
+        "E1",
+        "E5",
+        "F6",
+        "F7"
+      ]
+    },
+    {
+      "id": "6",
+      "showtimeId": "6",
+      "occupied": [
+        "A4",
+        "C8",
+        "E1",
+        "E2",
+        "F9",
+        "F10"
+      ]
+    },
+    {
+      "id": "7",
+      "showtimeId": "7",
+      "occupied": [
+        "A3",
+        "A9",
+        "B5",
+        "B9",
+        "C9",
+        "D10"
+      ]
+    },
+    {
+      "id": "8",
+      "showtimeId": "8",
+      "occupied": [
+        "A8",
+        "A10",
+        "B10",
+        "D9",
+        "D10",
+        "E1"
+      ]
+    },
+    {
+      "id": "9",
+      "showtimeId": "9",
+      "occupied": [
+        "A7",
+        "B2",
+        "E1",
+        "E2",
+        "E8",
+        "F7"
+      ]
+    },
+    {
+      "id": "10",
+      "showtimeId": "10",
+      "occupied": [
+        "A7",
+        "B3",
+        "C6",
+        "D10",
+        "E5",
+        "E10"
+      ]
+    },
+    {
+      "id": "11",
+      "showtimeId": "11",
+      "occupied": [
+        "A4",
+        "A5",
+        "B4",
+        "D4",
+        "E1",
+        "E4"
+      ]
+    },
+    {
+      "id": "12",
+      "showtimeId": "12",
+      "occupied": [
+        "C1",
+        "C10",
+        "D2",
+        "D9",
+        "E8",
+        "F4"
+      ]
+    },
+    {
+      "id": "13",
+      "showtimeId": "13",
+      "occupied": [
+        "B6",
+        "B10",
+        "C6",
+        "D2",
+        "E2",
+        "F5"
+      ]
+    },
+    {
+      "id": "14",
+      "showtimeId": "14",
+      "occupied": [
+        "A6",
+        "B2",
+        "B6",
+        "E1",
+        "E9",
+        "F4"
+      ]
+    },
+    {
+      "id": "15",
+      "showtimeId": "15",
+      "occupied": [
+        "B10",
+        "C2",
+        "D1",
+        "D4",
+        "D8",
+        "F1"
+      ]
+    },
+    {
+      "id": "16",
+      "showtimeId": "16",
+      "occupied": [
+        "A5",
+        "A8",
+        "B9",
+        "C9",
+        "D7",
+        "E3"
+      ]
+    },
+    {
+      "id": "17",
+      "showtimeId": "17",
+      "occupied": [
+        "A10",
+        "B1",
+        "C2",
+        "C9",
+        "D4",
+        "F3"
+      ]
+    },
+    {
+      "id": "18",
+      "showtimeId": "18",
+      "occupied": [
+        "A3",
+        "A5",
+        "D10",
+        "E1",
+        "E7",
+        "F3"
+      ]
+    },
+    {
+      "id": "19",
+      "showtimeId": "19",
+      "occupied": [
+        "C1",
+        "C2",
+        "C5",
+        "E9",
+        "F5",
+        "F7"
+      ]
+    },
+    {
+      "id": "20",
+      "showtimeId": "20",
+      "occupied": [
+        "A5",
+        "D2",
+        "D4",
+        "E2",
+        "E3",
+        "F6"
+      ]
+    },
+    {
+      "id": "21",
+      "showtimeId": "21",
+      "occupied": [
+        "A6",
+        "B8",
+        "D3",
+        "E7",
+        "E9",
+        "F8"
+      ]
+    },
+    {
+      "id": "22",
+      "showtimeId": "22",
+      "occupied": [
+        "A4",
+        "A5",
+        "B10",
+        "E6",
+        "E9",
+        "F1"
+      ]
+    },
+    {
+      "id": "23",
+      "showtimeId": "23",
+      "occupied": [
+        "B9",
+        "D1",
+        "E1",
+        "E8",
+        "E10",
+        "F7"
+      ]
+    },
+    {
+      "id": "24",
+      "showtimeId": "24",
+      "occupied": [
+        "A2",
+        "C5",
+        "C7",
+        "D2",
+        "E7",
+        "F8"
+      ]
+    },
+    {
+      "id": "25",
+      "showtimeId": "25",
+      "occupied": [
+        "A4",
+        "A8",
+        "B1",
+        "B4",
+        "D4",
+        "E4"
+      ]
+    },
+    {
+      "id": "26",
+      "showtimeId": "26",
+      "occupied": [
+        "A9",
+        "B6",
+        "B9",
+        "C8",
+        "F2",
+        "F4"
+      ]
+    },
+    {
+      "id": "27",
+      "showtimeId": "27",
+      "occupied": [
+        "A6",
+        "B1",
+        "C8",
+        "D1",
+        "D4",
+        "F10"
+      ]
+    },
+    {
+      "id": "28",
+      "showtimeId": "28",
+      "occupied": [
+        "A9",
+        "B8",
+        "C10",
+        "D10",
+        "F7",
+        "F10"
+      ]
+    },
+    {
+      "id": "29",
+      "showtimeId": "29",
+      "occupied": [
+        "B8",
+        "C5",
+        "C7",
+        "C9",
+        "E8",
+        "E10"
+      ]
+    },
+    {
+      "id": "30",
+      "showtimeId": "30",
+      "occupied": [
+        "A6",
+        "A10",
+        "B2",
+        "B5",
+        "F9",
+        "F10"
+      ]
+    },
+    {
+      "id": "31",
+      "showtimeId": "31",
+      "occupied": [
+        "A1",
+        "B2",
+        "B5",
+        "D4",
+        "E2",
+        "E7"
+      ]
+    },
+    {
+      "id": "32",
+      "showtimeId": "32",
+      "occupied": [
+        "A1",
+        "A10",
+        "B7",
+        "B9",
+        "C9",
+        "D9"
+      ]
+    },
+    {
+      "id": "33",
+      "showtimeId": "33",
+      "occupied": [
+        "A9",
+        "C1",
+        "C6",
+        "E1",
+        "E4",
+        "E9"
+      ]
+    },
+    {
+      "id": "34",
+      "showtimeId": "34",
+      "occupied": [
+        "D7",
+        "E4",
+        "E6",
+        "E8",
+        "F2",
+        "F9"
+      ]
+    },
+    {
+      "id": "35",
+      "showtimeId": "35",
+      "occupied": [
+        "A4",
+        "D2",
+        "D10",
+        "E8",
+        "F4",
+        "F6"
+      ]
+    },
+    {
+      "id": "36",
+      "showtimeId": "36",
+      "occupied": [
+        "A7",
+        "C8",
+        "D3",
+        "F8",
+        "F9",
+        "F10"
+      ]
+    },
+    {
+      "id": "37",
+      "showtimeId": "37",
+      "occupied": [
+        "A4",
+        "A5",
+        "B3",
+        "B4",
+        "C8",
+        "E5"
+      ]
+    },
+    {
+      "id": "38",
+      "showtimeId": "38",
+      "occupied": [
+        "A4",
+        "A8",
+        "B1",
+        "C2",
+        "D1",
+        "E3"
+      ]
+    },
+    {
+      "id": "39",
+      "showtimeId": "39",
+      "occupied": [
+        "A1",
+        "A7",
+        "A10",
+        "D9",
+        "E1",
+        "F10"
+      ]
+    },
+    {
+      "id": "40",
+      "showtimeId": "40",
+      "occupied": [
+        "A2",
+        "A5",
+        "B4",
+        "C6",
+        "E4",
+        "F9"
+      ]
+    },
+    {
+      "id": "41",
+      "showtimeId": "41",
+      "occupied": [
+        "A10",
+        "B7",
+        "C5",
+        "C7",
+        "E3",
+        "E5"
+      ]
+    },
+    {
+      "id": "42",
+      "showtimeId": "42",
+      "occupied": [
+        "A8",
+        "C6",
+        "D2",
+        "D3",
+        "D4",
+        "F8"
+      ]
+    },
+    {
+      "id": "43",
+      "showtimeId": "43",
+      "occupied": [
+        "A6",
+        "A7",
+        "A10",
+        "B10",
+        "D3",
+        "F10"
+      ]
+    },
+    {
+      "id": "44",
+      "showtimeId": "44",
+      "occupied": [
+        "B7",
+        "C2",
+        "D3",
+        "E9",
+        "F2",
+        "F10"
+      ]
+    },
+    {
+      "id": "45",
+      "showtimeId": "45",
+      "occupied": [
+        "A2",
+        "B1",
+        "B4",
+        "C6",
+        "D8",
+        "F9"
+      ]
+    },
+    {
+      "id": "46",
+      "showtimeId": "46",
+      "occupied": [
+        "A2",
+        "A10",
+        "D8",
+        "D9",
+        "E9",
+        "F3"
+      ]
+    },
+    {
+      "id": "47",
+      "showtimeId": "47",
+      "occupied": [
+        "A6",
+        "B7",
+        "B10",
+        "D8",
+        "E6",
+        "E9"
+      ]
+    },
+    {
+      "id": "48",
+      "showtimeId": "48",
+      "occupied": [
+        "B1",
+        "B5",
+        "C5",
+        "C6",
+        "D9",
+        "F4"
+      ]
+    },
+    {
+      "id": "49",
+      "showtimeId": "49",
+      "occupied": [
+        "B5",
+        "C2",
+        "D7",
+        "D9",
+        "E5",
+        "F4"
+      ]
+    },
+    {
+      "id": "50",
+      "showtimeId": "50",
+      "occupied": [
+        "B3",
+        "B6",
+        "E4",
+        "F3",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "id": "51",
+      "showtimeId": "51",
+      "occupied": [
+        "B3",
+        "B5",
+        "C8",
+        "F2",
+        "F6",
+        "F7"
+      ]
+    },
+    {
+      "id": "52",
+      "showtimeId": "52",
+      "occupied": [
+        "A2",
+        "C5",
+        "D4",
+        "D8",
+        "F1",
+        "F6"
+      ]
+    },
+    {
+      "id": "53",
+      "showtimeId": "53",
+      "occupied": [
+        "B3",
+        "B7",
+        "B8",
+        "D3",
+        "E9",
+        "F5"
+      ]
+    },
+    {
+      "id": "54",
+      "showtimeId": "54",
+      "occupied": [
+        "C5",
+        "D1",
+        "E3",
+        "F1",
+        "F6",
+        "F9"
+      ]
+    },
+    {
+      "id": "55",
+      "showtimeId": "55",
+      "occupied": [
+        "A6",
+        "A7",
+        "B5",
+        "C6",
+        "D3",
+        "F8"
+      ]
+    },
+    {
+      "id": "56",
+      "showtimeId": "56",
+      "occupied": [
+        "B3",
+        "B4",
+        "C2",
+        "D3",
+        "E4",
+        "F6"
+      ]
+    },
+    {
+      "id": "57",
+      "showtimeId": "57",
+      "occupied": [
+        "A1",
+        "C5",
+        "D3",
+        "E6",
+        "F7",
+        "F8"
+      ]
+    },
+    {
+      "id": "58",
+      "showtimeId": "58",
+      "occupied": [
+        "A6",
+        "A8",
+        "C7",
+        "E7",
+        "F5",
+        "F8"
+      ]
+    },
+    {
+      "id": "59",
+      "showtimeId": "59",
+      "occupied": [
+        "B2",
+        "B3",
+        "C10",
+        "D3",
+        "E10",
+        "F3"
+      ]
+    },
+    {
+      "id": "60",
+      "showtimeId": "60",
+      "occupied": [
+        "A6",
+        "C2",
+        "E5",
+        "F1",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "id": "61",
+      "showtimeId": "61",
+      "occupied": [
+        "A6",
+        "C8",
+        "D2",
+        "F1",
+        "F2",
+        "F10"
+      ]
+    },
+    {
+      "id": "62",
+      "showtimeId": "62",
+      "occupied": [
+        "A2",
+        "A9",
+        "A10",
+        "B1",
+        "E2",
+        "F10"
+      ]
+    },
+    {
+      "id": "63",
+      "showtimeId": "63",
+      "occupied": [
+        "A10",
+        "D2",
+        "E3",
+        "E4",
+        "E6",
+        "F6"
+      ]
+    },
+    {
+      "id": "64",
+      "showtimeId": "64",
+      "occupied": [
+        "A10",
+        "C5",
+        "D3",
+        "D10",
+        "E7",
+        "F6"
+      ]
+    },
+    {
+      "id": "65",
+      "showtimeId": "65",
+      "occupied": [
+        "A1",
+        "A2",
+        "A9",
+        "E6",
+        "F1",
+        "F6"
+      ]
+    },
+    {
+      "id": "66",
+      "showtimeId": "66",
+      "occupied": [
+        "A7",
+        "A9",
+        "B3",
+        "C10",
+        "D8",
+        "F2"
+      ]
+    },
+    {
+      "id": "67",
+      "showtimeId": "67",
+      "occupied": [
+        "A2",
+        "B4",
+        "B7",
+        "B9",
+        "F7",
+        "F9"
+      ]
+    },
+    {
+      "id": "68",
+      "showtimeId": "68",
+      "occupied": [
+        "B6",
+        "B7",
+        "C1",
+        "D7",
+        "E2",
+        "F3"
+      ]
+    },
+    {
+      "id": "69",
+      "showtimeId": "69",
+      "occupied": [
+        "A4",
+        "A9",
+        "C9",
+        "D9",
+        "F2",
+        "F8"
+      ]
+    },
+    {
+      "id": "70",
+      "showtimeId": "70",
+      "occupied": [
+        "C5",
+        "C9",
+        "D2",
+        "D8",
+        "E2",
+        "E7"
+      ]
+    },
+    {
+      "id": "71",
+      "showtimeId": "71",
+      "occupied": [
+        "A9",
+        "A10",
+        "D7",
+        "D8",
+        "D9",
+        "F7"
+      ]
+    },
+    {
+      "id": "72",
+      "showtimeId": "72",
+      "occupied": [
+        "A2",
+        "B2",
+        "D1",
+        "D7",
+        "E3",
+        "F4"
+      ]
+    },
+    {
+      "id": "73",
+      "showtimeId": "73",
+      "occupied": [
+        "A1",
+        "A10",
+        "B2",
+        "F4",
+        "F6",
+        "F7"
+      ]
+    },
+    {
+      "id": "74",
+      "showtimeId": "74",
+      "occupied": [
+        "A4",
+        "A8",
+        "D3",
+        "D10",
+        "E4",
+        "F1"
+      ]
+    },
+    {
+      "id": "75",
+      "showtimeId": "75",
+      "occupied": [
+        "C1",
+        "D3",
+        "D8",
+        "D10",
+        "E8",
+        "F8"
+      ]
+    },
+    {
+      "id": "76",
+      "showtimeId": "76",
+      "occupied": [
+        "A4",
+        "A7",
+        "B6",
+        "D10",
+        "F4",
+        "F5"
+      ]
+    },
+    {
+      "id": "77",
+      "showtimeId": "77",
+      "occupied": [
+        "A3",
+        "A7",
+        "B3",
+        "B8",
+        "D7",
+        "F4"
+      ]
+    },
+    {
+      "id": "78",
+      "showtimeId": "78",
+      "occupied": [
+        "A2",
+        "A5",
+        "D1",
+        "D10",
+        "F3",
+        "F10"
+      ]
+    },
+    {
+      "id": "79",
+      "showtimeId": "79",
+      "occupied": [
+        "B3",
+        "C1",
+        "D7",
+        "E3",
+        "E4",
+        "F8"
+      ]
+    },
+    {
+      "id": "80",
+      "showtimeId": "80",
+      "occupied": [
+        "B8",
+        "D1",
+        "D3",
+        "D7",
+        "D9",
+        "E9"
+      ]
+    },
+    {
+      "id": "81",
+      "showtimeId": "81",
+      "occupied": [
+        "B6",
+        "B7",
+        "D7",
+        "D8",
+        "D10",
+        "E9"
+      ]
+    },
+    {
+      "id": "82",
+      "showtimeId": "82",
+      "occupied": [
+        "A8",
+        "A9",
+        "B3",
+        "C9",
+        "D1",
+        "F8"
+      ]
+    },
+    {
+      "id": "83",
+      "showtimeId": "83",
+      "occupied": [
+        "A5",
+        "B6",
+        "C1",
+        "C8",
+        "D1",
+        "E7"
+      ]
+    },
+    {
+      "id": "84",
+      "showtimeId": "84",
+      "occupied": [
+        "A5",
+        "B4",
+        "B10",
+        "C10",
+        "E7",
+        "F5"
+      ]
+    },
+    {
+      "id": "85",
+      "showtimeId": "85",
+      "occupied": [
+        "A8",
+        "A10",
+        "E6",
+        "E7",
+        "E10",
+        "F4"
+      ]
+    },
+    {
+      "id": "86",
+      "showtimeId": "86",
+      "occupied": [
+        "A9",
+        "A10",
+        "B5",
+        "B7",
+        "C6",
+        "D2"
+      ]
+    },
+    {
+      "id": "87",
+      "showtimeId": "87",
+      "occupied": [
+        "A7",
+        "B1",
+        "C8",
+        "D4",
+        "E7",
+        "F2"
+      ]
+    },
+    {
+      "id": "88",
+      "showtimeId": "88",
+      "occupied": [
+        "B1",
+        "B5",
+        "C10",
+        "D7",
+        "E10",
+        "F8"
+      ]
+    },
+    {
+      "id": "89",
+      "showtimeId": "89",
+      "occupied": [
+        "B3",
+        "C1",
+        "C2",
+        "C5",
+        "C8",
+        "C9"
+      ]
+    },
+    {
+      "id": "90",
+      "showtimeId": "90",
+      "occupied": [
+        "A2",
+        "A6",
+        "C2",
+        "C6",
+        "D10",
+        "F1"
+      ]
+    },
+    {
+      "id": "91",
+      "showtimeId": "91",
+      "occupied": [
+        "A2",
+        "C2",
+        "C7",
+        "D1",
+        "D2",
+        "E10"
+      ]
+    },
+    {
+      "id": "92",
+      "showtimeId": "92",
+      "occupied": [
+        "A5",
+        "A8",
+        "B9",
+        "D7",
+        "D8",
+        "E4"
+      ]
+    },
+    {
+      "id": "93",
+      "showtimeId": "93",
+      "occupied": [
+        "A6",
+        "A7",
+        "B5",
+        "B7",
+        "B8",
+        "F5"
+      ]
+    },
+    {
+      "id": "94",
+      "showtimeId": "94",
+      "occupied": [
+        "A3",
+        "A9",
+        "B2",
+        "B8",
+        "F3",
+        "F4"
+      ]
+    },
+    {
+      "id": "95",
+      "showtimeId": "95",
+      "occupied": [
+        "B7",
+        "C8",
+        "C10",
+        "E8",
+        "F7",
+        "F10"
+      ]
+    },
+    {
+      "id": "96",
+      "showtimeId": "96",
+      "occupied": [
+        "A10",
+        "D4",
+        "D7",
+        "D9",
+        "E1",
+        "E9"
+      ]
+    },
+    {
+      "id": "97",
+      "showtimeId": "97",
+      "occupied": [
+        "A4",
+        "A6",
+        "B8",
+        "C1",
+        "E9",
+        "F6"
+      ]
+    },
+    {
+      "id": "98",
+      "showtimeId": "98",
+      "occupied": [
+        "A2",
+        "A5",
+        "B2",
+        "B8",
+        "C10",
+        "E5"
+      ]
+    },
+    {
+      "id": "99",
+      "showtimeId": "99",
+      "occupied": [
+        "A6",
+        "B5",
+        "B7",
+        "E3",
+        "F6",
+        "F10"
+      ]
+    },
+    {
+      "id": "100",
+      "showtimeId": "100",
+      "occupied": [
+        "A1",
+        "A5",
+        "A8",
+        "B7",
+        "C2",
+        "D2"
+      ]
+    },
+    {
+      "id": "101",
+      "showtimeId": "101",
+      "occupied": [
+        "A3",
+        "A9",
+        "B8",
+        "C9",
+        "D10",
+        "E4"
+      ]
+    },
+    {
+      "id": "102",
+      "showtimeId": "102",
+      "occupied": [
+        "A8",
+        "B1",
+        "B6",
+        "B7",
+        "D8",
+        "E10"
+      ]
+    },
+    {
+      "id": "103",
+      "showtimeId": "103",
+      "occupied": [
+        "A4",
+        "B2",
+        "B3",
+        "B10",
+        "E5",
+        "F7"
+      ]
+    },
+    {
+      "id": "104",
+      "showtimeId": "104",
+      "occupied": [
+        "B4",
+        "B9",
+        "D1",
+        "D7",
+        "D8",
+        "F3"
+      ]
+    },
+    {
+      "id": "105",
+      "showtimeId": "105",
+      "occupied": [
+        "A2",
+        "B2",
+        "B8",
+        "C5",
+        "E8",
+        "F6"
+      ]
+    },
+    {
+      "id": "106",
+      "showtimeId": "106",
+      "occupied": [
+        "A1",
+        "A2",
+        "A3",
+        "B7",
+        "D7",
+        "F1"
+      ]
+    },
+    {
+      "id": "107",
+      "showtimeId": "107",
+      "occupied": [
+        "B3",
+        "B6",
+        "D1",
+        "D3",
+        "D7",
+        "D10"
+      ]
+    },
+    {
+      "id": "108",
+      "showtimeId": "108",
+      "occupied": [
+        "A7",
+        "C10",
+        "E6",
+        "E7",
+        "F7",
+        "F9"
+      ]
+    },
+    {
+      "id": "109",
+      "showtimeId": "109",
+      "occupied": [
+        "B10",
+        "C8",
+        "D4",
+        "D7",
+        "D9",
+        "F8"
+      ]
+    },
+    {
+      "id": "110",
+      "showtimeId": "110",
+      "occupied": [
+        "B3",
+        "B4",
+        "B5",
+        "C2",
+        "E9",
+        "E10"
+      ]
+    },
+    {
+      "id": "111",
+      "showtimeId": "111",
+      "occupied": [
+        "A4",
+        "A9",
+        "C5",
+        "C8",
+        "E5",
+        "F1"
+      ]
+    },
+    {
+      "id": "112",
+      "showtimeId": "112",
+      "occupied": [
+        "A1",
+        "A5",
+        "A9",
+        "E5",
+        "F2",
+        "F8"
+      ]
+    },
+    {
+      "id": "113",
+      "showtimeId": "113",
+      "occupied": [
+        "A4",
+        "A6",
+        "B1",
+        "B7",
+        "C10",
+        "E7"
+      ]
+    },
+    {
+      "id": "114",
+      "showtimeId": "114",
+      "occupied": [
+        "B9",
+        "C7",
+        "D7",
+        "E3",
+        "E7",
+        "F8"
+      ]
+    },
+    {
+      "id": "115",
+      "showtimeId": "115",
+      "occupied": [
+        "A3",
+        "B2",
+        "B6",
+        "B9",
+        "D2",
+        "E9"
+      ]
+    },
+    {
+      "id": "116",
+      "showtimeId": "116",
+      "occupied": [
+        "A1",
+        "B1",
+        "B7",
+        "B8",
+        "C6",
+        "D1"
+      ]
+    },
+    {
+      "id": "117",
+      "showtimeId": "117",
+      "occupied": [
+        "A3",
+        "B6",
+        "B10",
+        "C1",
+        "C2",
+        "D10"
+      ]
+    },
+    {
+      "id": "118",
+      "showtimeId": "118",
+      "occupied": [
+        "A1",
+        "B2",
+        "B4",
+        "C2",
+        "C5",
+        "C7"
+      ]
+    },
+    {
+      "id": "119",
+      "showtimeId": "119",
+      "occupied": [
+        "A6",
+        "B3",
+        "B8",
+        "D3",
+        "D7",
+        "E6"
+      ]
+    },
+    {
+      "id": "120",
+      "showtimeId": "120",
+      "occupied": [
+        "A1",
+        "A6",
+        "B6",
+        "B7",
+        "D7",
+        "F4"
+      ]
+    },
+    {
+      "id": "121",
+      "showtimeId": "121",
+      "occupied": [
+        "A3",
+        "A6",
+        "A10",
+        "C8",
+        "E2",
+        "F7"
+      ]
+    },
+    {
+      "id": "122",
+      "showtimeId": "122",
+      "occupied": [
+        "A2",
+        "B5",
+        "B10",
+        "C8",
+        "E5",
+        "F8"
+      ]
+    },
+    {
+      "id": "123",
+      "showtimeId": "123",
+      "occupied": [
+        "A6",
+        "A10",
+        "D8",
+        "E2",
+        "E7",
+        "F3"
+      ]
+    },
+    {
+      "id": "124",
+      "showtimeId": "124",
+      "occupied": [
+        "C1",
+        "C7",
+        "E3",
+        "E10",
+        "F3",
+        "F5"
+      ]
+    },
+    {
+      "id": "125",
+      "showtimeId": "125",
+      "occupied": [
+        "A10",
+        "B9",
+        "D4",
+        "E4",
+        "F1",
+        "F10"
+      ]
+    },
+    {
+      "id": "126",
+      "showtimeId": "126",
+      "occupied": [
+        "A3",
+        "A10",
+        "D7",
+        "E6",
+        "E10",
+        "F7"
+      ]
+    },
+    {
+      "id": "127",
+      "showtimeId": "127",
+      "occupied": [
+        "C10",
+        "D7",
+        "E5",
+        "E9",
+        "F1",
+        "F6"
+      ]
+    },
+    {
+      "id": "128",
+      "showtimeId": "128",
+      "occupied": [
+        "A2",
+        "A9",
+        "D7",
+        "D8",
+        "E1",
+        "F3"
+      ]
+    },
+    {
+      "id": "129",
+      "showtimeId": "129",
+      "occupied": [
+        "E2",
+        "E8",
+        "E10",
+        "F6",
+        "F7",
+        "F9"
+      ]
+    },
+    {
+      "id": "130",
+      "showtimeId": "130",
+      "occupied": [
+        "A2",
+        "A3",
+        "A6",
+        "B5",
+        "E6",
+        "E9"
+      ]
+    },
+    {
+      "id": "131",
+      "showtimeId": "131",
+      "occupied": [
+        "A7",
+        "A9",
+        "C6",
+        "C7",
+        "D1",
+        "E5"
+      ]
+    },
+    {
+      "id": "132",
+      "showtimeId": "132",
+      "occupied": [
+        "A2",
+        "A4",
+        "D9",
+        "D10",
+        "E5",
+        "F8"
+      ]
+    },
+    {
+      "id": "133",
+      "showtimeId": "133",
+      "occupied": [
+        "A1",
+        "B6",
+        "B7",
+        "D2",
+        "D4",
+        "E8"
+      ]
+    },
+    {
+      "id": "134",
+      "showtimeId": "134",
+      "occupied": [
+        "A5",
+        "A6",
+        "D7",
+        "D9",
+        "F2",
+        "F6"
+      ]
+    },
+    {
+      "id": "135",
+      "showtimeId": "135",
+      "occupied": [
+        "A5",
+        "D3",
+        "D8",
+        "E7",
+        "F2",
+        "F7"
+      ]
+    },
+    {
+      "id": "136",
+      "showtimeId": "136",
+      "occupied": [
+        "A5",
+        "B6",
+        "B7",
+        "F1",
+        "F6",
+        "F10"
+      ]
+    },
+    {
+      "id": "137",
+      "showtimeId": "137",
+      "occupied": [
+        "B4",
+        "B5",
+        "D2",
+        "E6",
+        "F2",
+        "F3"
+      ]
+    },
+    {
+      "id": "138",
+      "showtimeId": "138",
+      "occupied": [
+        "A5",
+        "C7",
+        "D3",
+        "D4",
+        "E8",
+        "F9"
+      ]
+    },
+    {
+      "id": "139",
+      "showtimeId": "139",
+      "occupied": [
+        "A3",
+        "B9",
+        "E4",
+        "E5",
+        "E6",
+        "F4"
+      ]
+    },
+    {
+      "id": "140",
+      "showtimeId": "140",
+      "occupied": [
+        "A5",
+        "A10",
+        "B3",
+        "B7",
+        "C2",
+        "E3"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "fullName": "Elena Vance",
+      "email": "elena@movix.cinema",
+      "phone": "+1 (555) 234-8910",
+      "avatarUrl": null
+    }
+  ],
+  "cart": [
+    {
+      "id": "1",
+      "userId": "1",
+      "showtimeId": "5",
+      "seats": [
+        "C3",
+        "C4"
+      ],
+      "unitPrice": 21.5,
+      "subtotal": 43.0,
+      "bookingFee": 2,
+      "discount": 0,
+      "total": 45.0,
+      "promoCode": null
+    }
+  ],
+  "bookings": [
+    {
+      "id": "1",
+      "reference": "MVX-0001",
+      "userId": "1",
+      "showtimeId": "4",
+      "seats": [
+        "D5",
+        "D6"
+      ],
+      "unitPrice": 21.5,
+      "subtotal": 43.0,
+      "bookingFee": 2,
+      "discount": 0,
+      "total": 45.0,
+      "promoCode": null,
+      "paymentMethod": "card",
+      "status": "upcoming",
+      "qrCode": "MVX-0001",
+      "createdAt": "2026-12-28T12:00:00Z"
+    }
+  ],
+  "favorites": [
+    {
+      "id": "1",
+      "userId": "1",
+      "movieId": "517814"
+    }
+  ],
+  "subscribers": [],
+  "seatHolds": [],
+  "settings": {
+    "currency": "USD",
+    "bookingFee": 2,
+    "bookingFeeType": "per_booking",
+    "eveningStartsAt": "18:00",
+    "seatHoldMinutes": 10
+  }
+}

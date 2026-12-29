@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOVIX | Booking Confirmed</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Lato:wght@400;700&family=Source+Code+Pro:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/confirmation.css">
+</head>
+<body>
+  <main class="confirm-page">
+    <div class="confirm-icon">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg>
+    </div>
+    <h1>Booking Confirmed</h1>
+    <p class="confirm-text">Your seats are reserved. Present this digital QR pass at the auditorium entrance to skip the box office line.</p>
+    <span class="booking-id" id="booking-id">Loading…</span>
+    <article class="ticket">
+      <div class="ticket-info">
+        <header class="ticket-movie">
+          <img id="poster" alt="">
+          <div>
+            <span class="ticket-tag" id="tag"></span>
+            <h2 id="title"></h2>
+            <p id="branch"></p>
+          </div>
+        </header>
+        <dl class="ticket-details">
+          <div><dt>DATE</dt><dd id="date"></dd></div>
+          <div><dt>SHOWTIME</dt><dd id="time"></dd></div>
+          <div><dt>HALL</dt><dd id="hall"></dd></div>
+          <div><dt>SEATS</dt><dd class="mono seats" id="seats"></dd></div>
+          <div><dt>TOTAL PAID</dt><dd class="mono" id="total"></dd></div>
+        </dl>
+      </div>
+      <div class="ticket-qr">
+        <div id="qr"></div>
+        <span class="mono" id="code"></span>
+        <small id="gate"></small>
+      </div>
+    </article>
+    <div class="confirm-actions">
+      <button type="button" class="btn btn-primary" onclick="window.print()
+      ">         <svg width="1em" height="1em" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 21q-.825 0-1.412-.587T6 19v-2H4q-.825 0-1.412-.587T2 15v-4q0-1.275.875-2.137T5 8h14q1.275 0 2.138.863T22 11v4q0 .825-.587 1.413T20 17h-2v2q0 .825-.587 1.413T16 21zm-4-6h2q0-.825.588-1.412T8 13h8q.825 0 1.413.588T18 15h2v-4q0-.425-.288-.712T19 10H5q-.425 0-.712.288T4 11zm12-7V5H8v3H6V5q0-.825.588-1.412T8 3h8q.825 0 1.413.588T18 5v3zm2 4.5q.425 0 .713-.288T19 11.5t-.288-.712T18 10.5t-.712.288T17 11.5t.288.713t.712.287M16 19v-4H8v4zM4 10h16z"/></svg>
+      Download / Print Ticket</button>
+      <a class="btn" href="#">Return Home</a>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/confirmation.js"></script>
+</body>
+</html>
