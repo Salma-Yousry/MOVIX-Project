@@ -25,7 +25,7 @@
   --on-primary: #400013;
   --text: #F5F3F6;
   --text-secondary: #C9C5CC;
-  --white: #18171A; 
+  --white: #18171A;
   --bg: #131315;
   --bg-soft: #1D1C1F;
   --bg-muted: #232226;
@@ -34,9 +34,8 @@
   --success-soft: #14532D;
   --danger: #FFB4AB;
 }
-*,
-*::before,
-*::after {
+
+*, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -51,8 +50,7 @@ body {
   background: var(--bg);
 }
 
-button,
-input {
+button, input {
   font: inherit;
 }
 
@@ -253,8 +251,7 @@ button {
   color: var(--text-secondary);
 }
 
-.cart-lines div,
-.cart-total {
+.cart-lines div, .cart-total {
   display: flex;
   justify-content: space-between;
 }
@@ -265,8 +262,7 @@ button {
   color: var(--text);
 }
 
-.cart-lines .cart-discount,
-.cart-lines .cart-discount dd {
+.cart-lines .cart-discount, .cart-lines .cart-discount dd {
   color: var(--success);
 }
 
@@ -300,5 +296,120 @@ button {
 @media (max-width: 800px) {
   .cart-layout {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Responsive */
+.cart-layout > *, .cart-info, .cart-details > * {
+  min-width: 0;
+}
+
+.cart-details h2 {
+  overflow-wrap: anywhere;
+}
+
+.cart-price {
+  white-space: nowrap;
+}
+
+.cart-page h1 {
+  font-size: clamp(28px, 7vw, 40px);
+  line-height: 1.15;
+}
+
+.cart-lines div, .cart-total {
+  gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .cart-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+}
+
+/* Touch screens: larger targets, no iOS zoom on the input */
+@media (pointer: coarse) {
+  .cart-qty span {
+    height: 44px;
+    padding: 0 4px;
+    gap: 8px;
+  }
+
+  .cart-qty button {
+    min-width: 36px;
+    height: 40px;
+  }
+
+  .cart-remove, .cart-promo button, .cart-checkout {
+    min-height: 44px;
+  }
+
+  .cart-promo input {
+    height: 44px;
+    font-size: 16px;
+  }
+
+  .cart-checkout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .cart-page {
+    padding: 24px 12px;
+  }
+
+  .cart-page h1 {
+    margin-bottom: 20px;
+  }
+ 
+  .cart-item {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 14px;
+    padding: 14px;
+  }
+
+  .cart-info {
+    display: contents;
+  }
+
+  .cart-poster {
+    grid-column: 1;
+    width: 72px;
+    height: 108px;
+  }
+
+  .cart-details {
+    grid-column: 2;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 8px;
+  }
+
+  .cart-bottom {
+    grid-column: 1 / -1;
+  }
+
+  .cart-summary {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 340px) {
+  .cart-promo {
+    flex-direction: column;
+  }
+
+  .cart-promo input {
+    flex: none;
+    width: 100%;
+  }
+
+  .cart-promo button {
+    min-height: 40px;
   }
 }

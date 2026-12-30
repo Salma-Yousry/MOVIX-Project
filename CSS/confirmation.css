@@ -25,7 +25,7 @@
   --on-primary: #400013;
   --text: #F5F3F6;
   --text-secondary: #C9C5CC;
-  --white: #18171A; 
+  --white: #18171A;
   --bg: #131315;
   --bg-soft: #1D1C1F;
   --bg-muted: #232226;
@@ -34,9 +34,8 @@
   --success-soft: #14532D;
   --danger: #FFB4AB;
 }
-*,
-*::before,
-*::after {
+
+*, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -58,6 +57,7 @@ body {
   padding: 40px 16px;
   text-align: center;
 }
+
 .confirm-icon {
   display: grid;
   place-items: center;
@@ -68,18 +68,22 @@ body {
   background: var(--success-soft);
   color: var(--success);
 }
+
 h1, h2 {
   font-family: var(--font-heading);
 }
+
 h1 {
   font-size: 40px;
   line-height: 46px;
 }
+
 .confirm-text {
   max-width: 500px;
   margin: 12px 0;
   color: var(--text-secondary);
 }
+
 .booking-id {
   padding: 5px 16px;
   border: 1px solid var(--border);
@@ -102,10 +106,12 @@ h1 {
   box-shadow: 0 4px 12px rgb(0 0 0 / 8%);
   text-align: left;
 }
+
 .ticket-info {
   flex: 1;
   padding: 32px;
 }
+
 .ticket-movie {
   display: flex;
   align-items: center;
@@ -113,44 +119,53 @@ h1 {
   padding-bottom: 20px;
   border-bottom: 1px solid var(--border);
 }
+
 .ticket-movie img {
   width: 60px;
   height: 90px;
   border-radius: 6px;
   object-fit: cover;
 }
+
 .ticket-movie h2 {
   font-size: 30px;
   line-height: 36px;
 }
+
 .ticket-movie p {
   font-size: 12px;
   color: var(--text-secondary);
 }
+
 .ticket-tag {
   color: var(--primary);
   font-size: 12px;
   font-weight: 700;
 }
+
 .ticket-details {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px 12px;
   margin-top: 16px;
 }
+
 .ticket-details dt {
   color: var(--text-secondary);
   font-size: 11px;
   font-weight: 700;
 }
+
 .ticket-details dd {
   margin: 0;
   font-size: 15px;
   font-weight: 700;
 }
+
 .mono {
   font-family: var(--font-mono);
 }
+
 .ticket-details .seats {
   color: var(--primary);
 }
@@ -168,6 +183,7 @@ h1 {
   color: var(--text-secondary);
   font-size: 12px;
 }
+
 .ticket-qr svg {
   box-sizing: border-box;
   width: 122px;
@@ -185,6 +201,7 @@ h1 {
   justify-content: center;
   gap: 16px;
 }
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -198,14 +215,17 @@ h1 {
   text-decoration: none;
   cursor: pointer;
 }
+
 .btn-primary {
   border-color: var(--primary);
   background: var(--primary);
   color: var(--on-primary);
 }
+
 .btn-primary:hover {
   background: var(--primary-dark);
 }
+
 .btn:not(.btn-primary):hover {
   background: var(--bg-muted);
 }
@@ -214,6 +234,7 @@ h1 {
   .ticket {
     flex-direction: column;
   }
+
   .ticket-qr {
     box-sizing: border-box;
     width: 100%;
@@ -226,12 +247,12 @@ h1 {
   .confirm-actions {
     display: none;
   }
+
   .ticket {
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
   }
 }
-
 
 @media print {
   :root[data-theme="dark"] {
@@ -246,5 +267,81 @@ h1 {
     --border: #E2E0E3;
     --success: #166534;
     --success-soft: #DCFCE7;
+  }
+}
+
+/* Responsive */
+.ticket-info, .ticket-movie > * {
+  min-width: 0;
+}
+
+.ticket-movie img {
+  flex-shrink: 0;
+}
+
+.ticket-movie h2, .ticket-details dd, .booking-id {
+  overflow-wrap: anywhere;
+}
+
+.booking-id {
+  max-width: 100%;
+}
+
+h1 {
+  font-size: clamp(28px, 7vw, 40px);
+  line-height: 1.15;
+}
+
+.ticket-details {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.btn {
+  justify-content: center;
+  min-height: 44px;
+}
+
+@media screen and (max-width: 600px) {
+  .confirm-page {
+    padding: 28px 16px;
+  }
+
+  .ticket {
+    margin: 24px 0;
+    border-radius: 18px;
+  }
+
+  .ticket-info {
+    padding: 20px;
+  }
+
+  .ticket-movie h2 {
+    font-size: 24px;
+    line-height: 29px;
+  }
+
+  .ticket-details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .confirm-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+}
+
+@media screen and (max-width: 340px) {
+  .ticket-info {
+    padding: 16px;
+  }
+
+  .ticket-movie {
+    gap: 12px;
+  }
+
+  .ticket-movie img {
+    width: 48px;
+    height: 72px;
   }
 }
