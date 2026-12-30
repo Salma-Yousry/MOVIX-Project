@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+<link rel="stylesheet" href="../CSS/login.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+   
+     <header>
+  <div class="logo">
+    <a href="home.html">
+      <span><i class="fa-solid fa-film"></i></span> MOVIX
+    </a>
+  </div>
+  <div class="mood"><i class="fa-solid fa-moon"></i></div>
+</header>
+<div id="toast" class="toast"></div>
+   <section class="login">
+  
+  <div class="container">
+    <div class="tittle">
+      <h3>Welcome Back</h3>
+      <p>sign in to access your reserved seats and QR passes</p>
+    </div>
+
+    <div class="form">
+      <form id="loginForm">
+        <div>
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="example@movix-cinema.com" required autocomplete="off" >
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Please enter your password" required autocomplete="off" >
+        </div>
+        <button type="submit" id="btn">Sign In</button>
+      </form>
+    </div>
+
+    <p class="home-page">New to MOVIX? <a href="../register/register.html">Create an account</a></p>
+  </div>
+</section>
+
+
+
+<script src="../js/api.js"></script>
+
+    <script src="../JS/login.js"></script>
+</body>
+</html>

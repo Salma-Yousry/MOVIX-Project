@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOVIX</title>
+</head>
+<link rel="stylesheet" href="../CSS/seats.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<body>
+<nav class="navbar">
+  <div class="nav-left"><a class="logo-text" href="../home/home.html" class="logo">
+    <span><i class="fa-solid fa-film"></i></span> MOVIX
+  </a>
+
+   
+    <a href="../home/home.html">Home</a>
+    <a href="../movies/movies.html">Movies</a>
+    <a href="../coming-soon/coming-soon.html">Coming Soon</a>
+    <a href="../about/about.html">About Us</a>
+ 
+</div>
+  <div class="nav-actions">
+    <button id="themeToggle" class="theme-btn"
+      aria-label="Switch theme" title="Switch theme">
+      <i class="fa-solid fa-moon"></i>
+    </button>
+
+    <a href="../cart/cart.html" class="cart-btn"
+      aria-label="Shopping cart">
+      🛒
+    </a>
+  </div>
+</nav>
+   
+  <!-- toast notificat
+   ion -->
+    <div id="toast" class="toast"></div>
+  <main>
+    <a id="back" href="movies.html">← Back to Movie Details</a>
+    <h1>Select Your Seats</h1>
+
+    <div class="layout">
+      <section>
+        <div class="card filters">
+          <label>Branch <select id="branch"></select></label>
+          <label>Date <select id="date"></select></label>
+          <label>Showtime <select id="time"></select></label>
+          <div>Tickets
+            <div class="counter">
+              <button id="minus">−</button>
+              <span id="count">2</span>
+              <button id="plus">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="screen"></div>
+          <p class="center" id="screenName"></p>
+          <div id="seats"></div>
+          <div class="legend">
+            <span><i></i> Available</span>
+            <span><i class="selected"></i> Selected</span>
+            <span><i class="occupied"></i> Occupied</span>
+          </div>
+        </div>
+      </section>
+
+      <aside class="card">
+        <img id="poster" width="60" alt="">
+        <h3 id="title"></h3>
+        <p id="info"></p>
+        <hr>
+        <p>Selected Seats: <b id="chosen">-</b></p>
+        <p id="priceLine"></p>
+        <h2>Total: <span id="total">$0.00</span></h2>
+        <button id="continue">Continue to Cart</button>
+      </aside>
+    </div>
+  </main>
+
+  
+
+
+
+<script src="../js/api.js"></script>
+
+    <script src="../JS/seats.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>movix register</title>
+<link rel="stylesheet" href="../CSS/register.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    
+
+    <header>
+  <div class="logo">
+    <a href="home.html">
+      <span><i class="fa-solid fa-film"></i></span> MOVIX
+    </a>
+  </div>
+  <div class="mood"><i class="fa-solid fa-moon"></i></div>
+</header>
+
+    <section class="register">
+<div id="toast" class="toast"></div>
+<div class="container">
+<div class="tittle">
+    <h3>JOIN MOVIX</h3>
+<P>Create your account for instant seat reservations and digital
+    <br> passes</P>
+</div>
+
+<div class="form">
+   <div class="form">
+    <form id="registerForm">
+
+        <!-- Full Name -->
+        <div>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" autocomplete="off"  required>
+        </div>
+
+        <!-- Email -->
+        <div>
+            <label for="email">Email Address</label>
+            <input type="email" id="email" autocomplete="off"  required >
+        </div>
+
+        <!-- Password -->
+        <div>
+            <label for="password">Password</label>
+            <input type="password" autocomplete="off"  id="password" required >
+        </div>
+
+        <button type="submit" id="btn">Create Account</button>
+
+    </form>
+</div>
+
+
+
+
+
+<p class="sign_in">Already have an account? <span><a href="../login/login.html" target="_blank">sign in</a></span></p>
+
+
+</div>
+
+
+    </section>
+
+<script src="../js/api.js"></script>
+    <script src="../JS/register.js"></script>
+</body>
+</html>
