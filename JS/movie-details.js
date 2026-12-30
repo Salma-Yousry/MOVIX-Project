@@ -1,8 +1,7 @@
 async function getdata() {
 
     let result = await fetch(
-        "movix_db.json"
-    );
+ "../Data/movix_db.json"    );
 
     let dataa = await result.json();
     // الافلام
