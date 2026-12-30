@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="movie-details.css">
+    <link rel="stylesheet" href="dark-mode-color.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <!-- left side -->
+<div class="left-side">
+
+
+
+    <!--  1 logo -->
+    <div>
+    <i class="fa-solid fa-film"></i>
+   <p>MOVIX</p>   
+    </div>
+
+   <!-- 2 links -->
+    <nav>
+        <a href="">Home</a>
+        <a href="">Movies</a>
+        <a href="">Coming Soon</a>
+        <a href="">About Us</a>
+    </nav>
+
+</div>
+
+<!-- right side -->
+<div class="rigt-side">
+    
+<div class="dark-light"><i class="fa-solid fa-moon"></i></div>
+ 
+<div class="my-tickets">
+<i class="fa-solid fa-ticket"style="color: white; padding-right: 7px; "></i>
+<span>My Tickets</span>
+</div>
+
+<div class="cart-bag"> 
+<i class="fa-solid fa-bag-shopping" ></i>
+</div>
+
+<div class="menu-icon">
+    <i style="color: white;" class="fa-solid fa-bars"></i>
+</div>
+
+</div>
+
+</header>
+
+<!-- back ground  -->
+<section class="back-ground">
+<img  id="back-ground-poster" class="back-ground-img" src="./images/background.png" alt="back ground book" >
+</section>
+    
+<section class="film-details">
+
+
+    <!-- film -->
+
+<div>
+<img class="poster" id="movie-poster" src="./images/poster.png" alt="" srcset="">
+</div>
+
+
+<!-- about film -->
+
+
+<div class="film-description">
+
+ <div class="film-settings">
+    <p>NOW SHOWING</p>
+    <p>8.9 / 10 IMDb</p>
+    <p>PG-13</p>
+ </div>
+<h2 id="movie-title" class="movie-title">Harry Potter</h2>
+<p id="movie-meta"   class="movie-meta">Fantasy · 2h 32m · 2001 · English</p>
+<p id="film-overview" class="movie-description" >In 2049, orbital architect Mara Vance intercepts an unexplained acoustic signal radiating from a decommissioned observatory in the Atacama Desert—forcing a race against a closing solar window.</p>
+
+<div class="movie-buttons">
+
+    <button class="book-tickets">
+        <i class="fa-solid fa-ticket"></i>
+        Book Tickets
+    </button>
+
+    <button class="watch-trailer">
+        <i class="fa-regular fa-circle-play"></i>
+        Watch Trailer
+    </button>
+
+</div>
+<!-- trailer -->
+<dialog id="trailer-modal">
+
+    <div class="trailer-header">
+        <h3>Official Theatrical Trailer</h3>
+        <button id="close-trailer">✕</button>
+    </div>
+
+<iframe    id="trailer-video"    src=""   allowfullscreen>    </iframe>
+
+</dialog>
+
+<!-- the cast and directors -->
+<p  class="cast-header">Cast & Director</p>
+
+<div class="cast-directors">
+
+<div class="cast-card">
+<p id="first-actor"> henery</p>
+<p class="actor">Actor</p>
+</div>
+
+<div class="cast-card">
+<p id="second-actor"> henery</p>
+<p class="actor">Actor</p>
+</div>
+
+<div class="cast-card">
+<p id="third-actor"> henery</p>
+<p class="actor">Actor</p>
+</div>
+
+<div class="cast-card">
+<p id="fiurth-actor"> Henery</p>
+<p class="actor">Actor</p>
+</div>
+
+</div>
+
+<!-- finish cast directors -->
+
+<!-- Select Cinema & Showtime -->
+
+</div>
+
+
+</section>
+
+<!-- parent -->
+<div class="Select-Cinema">
+
+
+<div class="cinema-header">
+  <h3>Select Cinema & Showtime</h3>
+
+    <select id="cinema-select">
+
+        <option class="option" id="option1" value="1">MOVIX Grand Flagship</option>
+
+        <option class="option"  id="option2"  value="2">MOVIX Arts Quarter</option>
+
+        <option class="option"  id="option3"   value="3">MOVIX Harbour IMAX</option>
+ 
+    </select>
+</div>
+
+<!-- date -->
+<div class="cinema-date">
+
+    <label class="date">
+        <input type="radio" name="date">
+        <span id="date1">Today · Dec 24</span>
+    </label>
+
+    <label class="date">
+        <input type="radio" name="date">
+        <span id="date2">Thu · Dec 25</span>
+    </label>
+
+    <label class="date">
+        <input type="radio" name="date">
+        <span id="date3">Fri · Dec 26</span>
+    </label>
+
+</div>
+<!-- <p id="date4" class="date">Sat · Dec 27</p> -->
+
+
+
+<!-- date and cinema -->
+
+<div class="choose-cinema">
+
+    <label class="cinema-time">
+        <input type="radio" name="time">
+        <h3 id="time1">4:15 PM</h3>
+        <p id="tickt1">Standard · $15.00</p>
+    </label>
+
+    <label class="cinema-time">
+        <input type="radio" name="time">
+        <h3 id="time2">7:30 PM</h3>
+        <p id="tickt2">IMAX Laser · $21.50</p>
+    </label>
+
+    <label class="cinema-time">
+        <input type="radio" name="time">
+        <h3 id="time3">9:00 PM</h3>
+        <p id="tickt3">Dolby Cinema · $23.00</p>
+    </label>
+
+</div>
+<!-- 
+    <div class="cinema-time">
+        <h3 id="time4">10:45 PM</h3>
+        <p id="tickt4">IMAX Laser · $21.50</p>
+    </div> -->
+<div class="booking-action">
+    <button id="continue-booking">
+        Continue to Seat Selection
+        <i class="fa-solid fa-arrow-right"></i>
+    </button>
+</div>
+</div>
+
+
+</div>
+<!-- finish Select-Cinema -->
+
+
+<!-- footer -->
+
+<footer class="footer">
+
+    <h3>MOVIX Cinemas</h3>
+
+    <p>© 2026 MOVIX Cinemas. All rights reserved.</p>
+
+</footer>
+    <script src="movie-details.js"></script>
+</body>
+</html>

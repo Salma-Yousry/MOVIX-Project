@@ -1,0 +1,769 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box; 
+}
+body {
+background-color: var(--film-description-background);
+}
+header>div>div{
+    display: flex;
+    margin-right: 20px;
+}
+header>div>div>p{
+    padding-left: 7px;
+    color: var(--white-color);
+}
+
+header>div>div>i{
+     color:var(--primary-color);
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:var(--header-bg);
+        border-bottom: 1px solid var(--white-transparent);
+    min-height: 60px;
+    width: 100%;
+   padding: 10px 20px;
+   position: sticky;
+top: 0;
+z-index: 1000;
+}
+header>div>nav>a:hover{
+  color: var(--primary-color);
+  border-bottom:1px solid var(--primary-color) ;
+}
+
+
+header>div>nav>a{
+    text-decoration: none;
+    color: var(--nav-text);
+    margin: 10px;
+}
+
+.left-side{
+    display: flex;
+        align-items: center;
+
+}
+.left-side>div>i{
+        transform: scaleY(1.5);
+
+}
+
+.rigt-side{ 
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+.dark-light{
+    background-color: black;
+    border: 1px solid color-mix(in srgb, var(--white-color) 79.7%, transparent);
+    border-radius: 50%;
+    min-height:30px;
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+.dark-light i{
+    color: color-mix(in srgb, var(--white-color) 90.6%, transparent);
+        font-size: 12px;
+
+
+}
+.my-tickets{
+    display: flex;
+     color: var(--white-color); 
+     font-size: 13px;
+}
+.cart-bag{
+    background-color: var(--cart-bg);
+    border-radius: 50%;
+    min-height:30px;
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.cart-bag>i{
+    color: var(--white-color);
+font-size: 12px;
+
+}
+
+.menu-icon {
+    display: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+.dark-light,
+.cart-bag {
+    flex-shrink: 0;
+}
+
+/* لو عرض الشاشه اقل من 1024 اعمل كدا */
+@media (max-width: 1024px) {
+
+    header {
+        padding: 10px 15px;
+    }
+
+    header > div > nav > a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    header > div > div {
+        margin-right: 10px;
+    }
+
+    .my-tickets span {
+        display: none;
+    }
+
+}
+
+
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 10px;
+    }
+
+    .left-side nav {
+        display: none;
+    }
+
+    .menu-icon {
+        display: flex;
+        align-items: center;
+    }
+
+    .rigt-side {
+        gap: 10px;
+    }
+/* شيلنا ال Margin عشان فيه gap */
+    header > div > div {
+        margin-right: 0;
+    }
+/* كدا مديناها pading 7 ف شيلنا كلمه التذكره ف هشيل بقا padding */
+/* حطيته important لانه كتبته inline  */
+    .my-tickets i {
+        padding-right: 0 !important;
+    }
+}
+
+/* end css of header */
+
+
+/* back ground of poster */
+.back-ground-img {
+    width: 100%;
+    height:70vh;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    /* ألصوره هتبدا تختفي من 65% */
+ mask-image: linear-gradient(to bottom, black 65%, transparent 100%);
+
+}
+
+
+
+
+.film-details{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+background-color: var(--film-description-background);
+
+}
+
+.poster{
+    width: 300px;
+    height: 400px;
+    position: relative;
+    top: -200px;
+    left: 20px;
+    transform: scaleY(1.3);
+    border: 3px solid var(--white-color);
+    border-radius: 10px;
+}
+
+.film-description{
+display: flex;
+flex-direction: column;
+justify-content: start;
+height: 60vh;
+width: 100%;
+padding-left: 40px;
+}
+
+.film-settings{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+         gap: 10px;
+
+}
+.film-settings p {
+    height: 30px;
+    padding: 0 20px;
+    border-radius: 10px;
+    background-color: var(--film-back-ground);
+    color: color-mix(in srgb, var(--white-color) 81.7%, transparent);
+    font-size: 12px;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: -220px;
+}
+.film-settings p:hover{
+    background-color: var(--cart-bg);
+}
+.movie-title{
+
+    color: var(--white-color);
+    font-size: 45px;
+    position: relative;
+        top: -200px;
+letter-spacing: 2px;
+}
+.movie-meta{
+    color: rgba(235, 234, 234, 0.831);
+    position: relative;
+    top: -170px;
+
+}
+
+.movie-description{width: 45%; display: flex; flex-wrap: wrap;
+color: var(--white-color);
+/* padding-top: 20px; */
+    position: relative;
+    top: -160px;
+
+;}
+
+.movie-buttons {
+    display: flex;
+    gap: 15px;
+    position: relative;   
+
+}
+.movie-buttons::after
+{
+content: "";
+position: absolute;
+width: 90%;
+top: -40px;
+left: 0;
+height: 1px;
+background-color: var(--white-transparent);
+
+}
+
+
+
+.movie-buttons button {
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    position: relative;
+    top: -140px;
+
+}
+
+.book-tickets {
+    background-color: var(--primary-color);
+    color: var(--cart-bg);
+    border: 1px solid var(--primary-color);
+}
+
+.book-tickets:hover {
+    background-color: var(--cart-bg);
+    color: var(--white-color);
+    border-color: var(--cart-bg);
+}
+
+.watch-trailer {
+    background-color: var(--header-bg);
+    color: var(--white-color);
+    border: 1px solid var(--border-color);
+}
+
+.watch-trailer:hover {
+    background-color: var(--primary-color);
+    color: var(--cart-bg);
+    border-color: var(--primary-color);
+}
+
+.booking-action {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 25px;
+    padding: 0 20px 20px;
+}
+
+#continue-booking {
+    background-color: #ff8da9;
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#continue-booking:hover {
+    background-color: #ff7095;
+}
+.cast-directors{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 30%;
+    position: relative;
+    top: -60px;
+    right: 20px;
+
+}
+.cast-card{
+width: 22%;
+height:50% ;
+border: 1px solid var(--nav-text);
+border-radius: 15px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: start;
+gap: 5px;
+padding-left: 19px;
+color:var(--white-color);
+}
+
+.cast-header{
+    color: var(--white-color); 
+     font-size: 30px; 
+     position: relative;
+       top:  -60px;
+}
+.actor{
+    color: var(--white-transparent);
+}
+
+.Select-Cinema{
+    min-height: 250px;
+    width: 75%;
+    margin-left: auto;
+   margin-top: -100px;
+    margin-bottom: 40px;
+    margin-right:31px ;
+border: 1px solid var(--nav-text);
+border-radius: 15px;
+
+}
+
+.cinema-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.cinema-header>h3{
+    color: var(--white-color);
+    margin-top: 15px;
+    margin-left: 15px;
+    margin-bottom: 20px;
+}
+
+#cinema-select{
+    border: 1px solid var(--nav-text);
+    width: 210px;
+    height: 30px;
+    margin-top: 15px;
+    margin-right: 15px;
+    border-radius: 5px;
+    color: var(--white-color);
+    background-color: transparent;
+}
+.option{
+    background-color: rgb(0, 0, 0);
+}
+.cinema-date{
+   width: 50%;
+   height: 50px;
+   display: flex; 
+   justify-content: space-evenly;
+   align-items: center;
+   gap: 10px;
+margin-left: 10px;
+}
+.date{
+   width: 30%;
+   height: 23px;
+   border: 1px solid var(--nav-text);
+   border-radius: 5px;
+   margin-left: 10px;
+   margin-right: 10px;
+    display: flex; 
+   justify-content: center;
+   align-items: center;
+   transition: 0.5s ease;
+    cursor: pointer;
+color: var(--white-color);
+border:  1px solid var(--white-transparent);
+}
+.date:hover{
+    background-color: var(--primary-color);
+    transform: scale(1.08);
+
+
+}
+.choose-cinema {
+    width: 95%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+    margin-left: 10px;
+}
+
+.cinema-time {
+    flex: 1;
+    padding: 20px 15px;
+    /* background-color: #171719; */
+    border: 1px solid var(--nav-text);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.cinema-time h3 {
+    color: var(--white-color);
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.cinema-time p {
+    color: var(--nav-text);
+    font-size: 14px;
+}
+
+.cinema-time:hover {
+    background-color: var(--cinema-hover);
+    border: 3px solid var(--cart-bg);
+    transform: scale(1.03);
+}
+
+.cinema-time:hover h3 {
+    color: var(--primary-color);
+}
+
+.cinema-time:hover p{
+        color: var(--white-color);
+
+}
+
+.footer {
+    width: 100%;
+    min-height: 100px;
+    background-color: var(--film-description-background);
+    border-top: 1px solid var(--white-transparent);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin-top: 60px;
+}
+
+.footer h3 {
+    color: var(--white-color);
+    font-size: 22px;
+}
+
+.footer p {
+    color: var(--nav-text);
+    font-size: 14px;
+}
+
+/* tablet */
+@media (max-width: 1024px) {
+
+    .film-details {
+        align-items: flex-start;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .poster {
+        width: 220px;
+        height: auto;
+        position: static;
+        transform: none;
+    }
+
+    .film-description {
+        height: auto;
+        padding-left: 0;
+        gap: 20px;
+        min-width: 0;
+    }
+
+    .film-settings p,
+    .movie-title,
+    .movie-meta,
+    .movie-description,
+    .movie-buttons button,
+    .cast-header,
+    .cast-directors {
+        position: static;
+    }
+
+    .movie-buttons::after {
+        display: none;
+    }
+
+    .movie-title {
+        font-size: 30px;
+        overflow-wrap: anywhere;
+    }
+
+    .movie-description {
+        width: 100%;
+    }
+
+    .film-settings,
+    .movie-buttons,
+    .cast-directors {
+        flex-wrap: wrap;
+    }
+
+    .cast-directors {
+        height: auto;
+        gap: 10px;
+    }
+
+    .cast-card {
+        width: 48%;
+        height: auto;
+        min-height: 80px;
+        padding: 15px;
+        overflow-wrap: anywhere;
+    }
+
+    .Select-Cinema {
+        width: 95%;
+        margin: 50px auto 30px;
+        padding-bottom: 20px;
+    }
+
+    .cinema-date {
+        width: 90%;
+        height: auto;
+        flex-wrap: wrap;
+    }
+
+    .date {
+        width: auto;
+        flex: 1;
+        min-width: 110px;
+        margin: 0;
+        padding: 5px;
+        height: auto;
+    }
+
+    .choose-cinema {
+        flex-wrap: wrap;
+    }
+
+    .cinema-time {
+        min-width: 150px;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .back-ground-img {
+        height: 35vh;
+    }
+
+    .film-details {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+    }
+
+    .poster {
+        width: 180px;
+        margin-top: -80px;
+    }
+
+    .film-description {
+        width: 100%;
+        gap: 15px;
+    }
+
+    .film-settings p {
+        padding: 0 10px;
+    }
+
+    .movie-title {
+        font-size: 25px;
+        letter-spacing: 0;
+    }
+
+    .movie-buttons button {
+        flex: 1;
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .cast-header {
+        font-size: 24px;
+    }
+
+    .cast-directors {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cast-card {
+        width: 100%;
+    }
+
+    .Select-Cinema {
+        width: 95%;
+        margin: 30px auto;
+    }
+
+    .cinema-header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .cinema-header h3,
+    #cinema-select {
+        margin: 0;
+    }
+
+    #cinema-select {
+        width: 100%;
+    }
+
+    .cinema-date {
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+    }
+
+    .date {
+        min-height: 35px;
+    }
+
+    .choose-cinema {
+        width: 100%;
+        flex-direction: column;
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .cinema-time {
+        width: 100%;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+}
+
+.date input,
+.cinema-time input {
+    position: absolute;
+    opacity: 0;
+}
+
+.date,
+.cinema-time {
+    cursor: pointer;
+}
+
+/* Selected Date */
+.date:has(input:checked) {
+    background-color: #ff8fa8;
+    border-color: #ff8fa8;
+    color: #310d19;
+}
+
+/* Selected Showtime */
+.cinema-time:has(input:checked) {
+    background-color: #575256;
+    border-color: #90143c;
+}
+
+/* Selected Time Text */
+.cinema-time:has(input:checked) h3 {
+    color: #ff8fa8;
+}
+
+#trailer-modal {
+    width: 75%;
+    max-width: 900px;
+    margin: auto;
+    padding: 0;
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    background-color: var(--header-bg);
+    color: var(--white-color);
+    overflow: hidden;
+}
+
+#trailer-modal::backdrop {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.trailer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+#close-trailer {
+    background: transparent;
+    border: none;
+    color: var(--white-color);
+    font-size: 25px;
+    cursor: pointer;
+}
+
+#trailer-video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+}
