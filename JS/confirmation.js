@@ -1,30 +1,30 @@
 (async () => {
-  const page = document.querySelector('.confirm-page');
+  var page = document.querySelector('.confirm-page');
 
   try {
-    const db = await getDB();
+    var db = await getDB();
     if (!currentUser()) { page.textContent = 'Please sign in to see your tickets.'; return; }
 
-    const all = await getMyBookings();
-    const ref = new URLSearchParams(location.search).get('ref');
-    const bookings = ref
+    var all = await getMyBookings();
+    var ref = new URLSearchParams(location.search).get('ref');
+    var bookings = ref
       ? all.filter(b => ref.split(',').includes(b.reference))
       : all.slice(-1);
     if (!bookings.length) { page.textContent = 'Booking not found.'; return; }
 
-    const template = page.querySelector('.ticket');
-    const actions = page.querySelector('.confirm-actions');
-    const money = n => new Intl.NumberFormat('en-US', { style: 'currency', currency: db.settings.currency }).format(n);
+    var template = page.querySelector('.ticket');
+    var actions = page.querySelector('.confirm-actions');
+    var money = n => new Intl.NumberFormat('en-US', { style: 'currency', currency: db.settings.currency }).format(n);
 
-    for (const booking of bookings) {
-      const movie = await getMovie(booking.movieId);
-      const hall = db.halls.find(h => h.id === booking.hallId);
-      const branch = db.branches.find(b => b.id === booking.branchId);
-      const at = new Date(`${booking.date}T${booking.time}`);
+    for (var booking of bookings) {
+      var movie = await getMovie(booking.movieId);
+      var hall = db.halls.find(h => h.id === booking.hallId);
+      var branch = db.branches.find(b => b.id === booking.branchId);
+      var at = new Date(`${booking.date}T${booking.time}`);
 
-      const ticket = template.cloneNode(true);
-      const q = id => ticket.querySelector('#' + id);
-      const set = (id, text) => { q(id).textContent = text; };
+      var ticket = template.cloneNode(true);
+      var q = id => ticket.querySelector('#' + id);
+      var set = (id, text) => { q(id).textContent = text; };
 
       q('poster').src = movie.posterUrl;
       q('poster').alt = movie.title + ' poster';
@@ -39,7 +39,7 @@
       set('code', `${booking.reference}-${booking.seats.join('')}`);
       set('gate', `Scan at ${hall.name} Gate`);
 
-      const qr = qrcode(0, 'M');
+      var qr = qrcode(0, 'M');
       qr.addData(`MOVIX|${booking.reference}|${booking.showtimeId}|${booking.seats.join(',')}`);
       qr.make();
       q('qr').outerHTML = qr.createSvgTag({ cellSize: 4, margin: 16, scalable: true });

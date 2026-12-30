@@ -24,7 +24,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=iFl4YeX6jmc",
       "director": "Anthony Russo, Joe Russo",
       "cast": [
         {
@@ -68,7 +68,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=Ycfws22aNhA",
       "director": "Denis Villeneuve",
       "cast": [
         {
@@ -112,7 +112,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=YE2uj75-3bs",
       "director": null,
       "cast": []
     },
@@ -140,7 +140,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=P3uI5sLosKU",
       "director": "Destin Daniel Cretton",
       "cast": [
         {
@@ -183,7 +183,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=RjEZaUBbUvU",
       "director": "David Fincher",
       "cast": [
         {
@@ -216,7 +216,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
       "director": "Siddharth Anand",
       "cast": [
         {
@@ -254,7 +254,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=NOIgZYlYvyk",
       "director": "Chris Columbus",
       "cast": [
         {
@@ -299,7 +299,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=VL-xjzQFWsY",
       "director": "Brad Bird",
       "cast": [
         {
@@ -338,7 +338,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=f_bKjZeJBBI",
       "director": "Christopher Nolan",
       "cast": [
         {
@@ -383,7 +383,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=vKn7u5xv4ts",
       "director": "Jake Kasdan",
       "cast": [
         {
@@ -431,7 +431,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=UKaWzMf9Ybc",
       "director": null,
       "cast": []
     },
@@ -459,7 +459,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=drVqSxPSa6w",
       "director": null,
       "cast": []
     },
@@ -486,7 +486,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=Way9Dexny3w",
       "director": "Denis Villeneuve",
       "cast": [
         {
@@ -530,7 +530,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=fS35YSjopjE",
       "director": "Francis Lawrence",
       "cast": [
         {
@@ -568,7 +568,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
       "director": "Ti West",
       "cast": [
         {
@@ -601,7 +601,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=8g18jFHCLXk",
       "director": "Denis Villeneuve",
       "cast": [
         {
@@ -644,7 +644,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/yvirUYrva23IudARHn3mMGVxWqM.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=d9erkpdh5o0",
       "director": "Rich Lee",
       "cast": [
         {
@@ -682,7 +682,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=VyHV0BRtdxo",
       "director": "Chris Columbus",
       "cast": [
         {
@@ -724,7 +724,7 @@
       "overviewAr": null,
       "posterUrl": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=cmjpadVj-Vk",
       "director": "Robert Eggers",
       "cast": [
         {
@@ -789,7 +789,7 @@
       "overviewAr": "زين، صبي يبلغ من العمر 12 عامًا يسعى للبقاء على قيد الحياة في شوارع بيروت، يقاضي والديه لأنهما جلباه إلى عالم غير عادل.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/dQWfLmt9aU6Xe6yNPmEZJoLOPxX.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/sEW8q9al73rtow257dXAusD9yS7.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=wsCWP--3ZCg",
       "director": "Nadine Labaki",
       "cast": [
         {
@@ -821,7 +821,7 @@
       "overviewAr": "حين يقرر رجل أعمال فاشل وأب مفلس سداد ديونه، يبتكر خطة متهورة ويختطف والده بنفسه.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/eU1iuYCeba88kNYv9KxOFqBE3io.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/Ae00E0rpUIihDrJ1C0HvhufYa5d.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=Y0D3q0WNd6M",
       "director": null,
       "cast": []
     },
@@ -848,7 +848,7 @@
       "overviewAr": "باستخدام تسجيلات صوتية حقيقية، تقدم كوثر بن هنية عملا عن صرخات الاستغاثة الأخيرة لطفلة فلسطينية.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/ms7bBOQ4HD5txJuGItSNKyXGsxE.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/nBraEAWIC4DMf5lybx8fNiidtW3.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=hrssPpqv6vc",
       "director": "Kaouther Ben Hania",
       "cast": []
     },
@@ -875,7 +875,7 @@
       "overviewAr": "يضطر عميل الإنتربول خالد العزازي للتعاون مع أحد أعضاء عصابة الكلاب السبعة في مهمة لمكافحة تجارة المخدرات.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/sqtFKaktHBb52pR3jygsjDAPJ1o.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=cR-RdaPmBLs",
       "director": null,
       "cast": []
     },
@@ -902,7 +902,7 @@
       "overviewAr": "ممثل مصري شهير يتعرض لضغوط لبطولة فيلم عن رئيس الجمهورية.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/1AGWpVpJNKx8d2R8OvVfHxuk3l9.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/84DgFoFDppvf3i5MKZzOctx9HFz.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=zh3K9WxWxQA",
       "director": "Tarik Saleh",
       "cast": []
     },
@@ -928,7 +928,7 @@
       "overviewAr": "حكاية عائلة فلسطينية عبر ثلاثة أجيال.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/nfEgEjPJWxcAjOQukOhFE0Mpsaz.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/gRMJQCyl6T2kFJlqRm3Gpo6HP0i.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=obY98vk76Hs",
       "director": "Cherien Dabis",
       "cast": []
     },
@@ -956,7 +956,7 @@
       "overviewAr": "يقع موظف في شباك متدربته ويتبعها إلى منتجع صحراوي تجتاحه قوى غريبة.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/53h5Z8ll4ahF08CQcZvDeRVGyvw.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/nWDnVpWGmBp15sdGNtFV1HBpBE4.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=IzEFUsqD04w",
       "director": null,
       "cast": []
     },
@@ -982,7 +982,7 @@
       "overviewAr": "ضابطة شرطة تعمل في وظيفة إدارية وتسعى بشتى الطرق للعمل في مهمات صعبة.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/y2CjiMwX2Aa3JqMKyb1uY6xN64v.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/8mesfWCNQbIhvw2sQNAefMfb6O8.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=d1vMcDTXMtI",
       "director": null,
       "cast": [
         {
@@ -1019,7 +1019,7 @@
       "overviewAr": "يوثق الفيلم تدمير مسافر يطا في الضفة الغربية المحتلة والتحالف بين الناشط باسل والصحفي يوفال.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/yy01VhZJ0EXnAzaUZ6cIaG7QCQU.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/bBleQSVXH97a0G2oF9MDAYCOlLG.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=hWlx4J8coxU",
       "director": null,
       "cast": []
     },
@@ -1047,7 +1047,7 @@
       "overviewAr": "يعمل طه صيدلانيًا، وعندما تحدث جريمة قتل غامضة يتغير عالمه إلى الأبد.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/2R7XkEk15ZYrS4uaP8zYm4RZfsE.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/xjRtu8lwnLTZp0oM8cvf5GuM1fo.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=9cO54cwkN1I",
       "director": "Marwan Hamed",
       "cast": [
         {
@@ -1086,7 +1086,7 @@
       "overviewAr": "تختفي جوهرة في قلب الرياض، ويتولى قضيتها محقق ما زال يحمل فقد ابنه.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/9WuNpIJwrm7F8C0wCxXzSPcAABM.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/4WQwg6LfqhH6vTQpgDIadPaKHrA.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=udDhvz1s_AI",
       "director": null,
       "cast": []
     },
@@ -1114,7 +1114,7 @@
       "overviewAr": "مطرب في فرقة شعبية وصديقه الشاعر يمران بالعديد من المواقف الطريفة.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/xqoubLur5xjUMLkPMQSr9f2qiBd.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/81KWH2wQHkVycD9NmR4ayXlKeXx.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=Xii2v4ys9Mc",
       "director": null,
       "cast": []
     },
@@ -1141,7 +1141,7 @@
       "overviewAr": "تتشابك المصائر خلال رحلة نزوح أسرة من سوريا.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/AlM8CUq1tlhZ0t4k6OhOWJhLVwO.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/yTYbKHC3f32iCNvdfvGblnPvJ6U.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=sAWwT2ENK_c",
       "director": "Brandt Andersen",
       "cast": []
     },
@@ -1168,7 +1168,7 @@
       "overviewAr": "بعد غياب طويل يعود شاب مصري يحمل الجنسية الأمريكية إلى وطنه فيكتشف واقعًا مختلفًا عما تخيله.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/7IRqRKyPth00lITljHES4zAsdyk.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/fiXkW2f7HzkjrelKnkqwtpeROVU.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=I6ig5pQ-wGc",
       "director": "Khaled Marei",
       "cast": [
         {
@@ -1201,7 +1201,7 @@
       "overviewAr": "فتاة تسافر بمفردها على طريق جبلي منعزل تساعد شابًا غريبًا فتتحول الرحلة إلى مواجهة مرعبة.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/oYu337ZCRCpg3g5wdzoixJqunkp.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/ad1AoWcd42SYBXC3cVuDvuJeDWj.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=dOF77m__vsk",
       "director": null,
       "cast": []
     },
@@ -1229,7 +1229,7 @@
       "overviewAr": "بلطجي ينسى مكان إخفاء شاهد اختطفه فيستعين بأخصائية تنويم مغناطيسي.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/i54jDaO9aFr7eAVMv02lnaPXvN4.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/x4wQePzvBw1eJjWHOk6PUZBch7N.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=ISPqPzVa9go",
       "director": null,
       "cast": []
     },
@@ -1257,7 +1257,7 @@
       "overviewAr": "خلال فترة الأربعينات يرفض رئيس قسم شرطة كرموز تسليم جندي إنجليزي فتتم محاصرة القسم.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/kqdDOLFyZ8I5nAD5j6yuU8NT9Jg.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/pRqhQDwgopatTHAxdkH4xiCMDag.jpg",
-      "trailerUrl": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=eQ8vKQBJY78",
       "director": null,
       "cast": []
     }
