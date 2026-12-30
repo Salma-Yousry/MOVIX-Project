@@ -70,7 +70,7 @@ registerForm.addEventListener("submit", async function (e) {
 
         // Go to Login page after 3 seconds
         setTimeout(function () {
-            window.location.href = "../login/login.html";
+            window.location.href = "../HTML/login.html";
         }, 3000);
 
     } catch (error) {
