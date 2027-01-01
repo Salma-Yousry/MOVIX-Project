@@ -26,7 +26,7 @@ async function getDB() {
 async function getMovies({ search = "", category = "All Films", language, minRating = 0,
   status, sort = "popularity", page = 1, limit = 6 } = {}) {
   const list = (await getDB()).movies.filter(m =>
-    m.title.toLowerCase().includes(search.toLowerCase()) &&
+    (m.title.toLowerCase().includes(search.toLowerCase()) || (m.titleAr || "").includes(search)) &&
     (category === "All Films" || m.genres.includes(category) ||
       m.format === category || m.language === category) &&
     (!language || m.language === language) &&
@@ -150,25 +150,19 @@ async function addToCart(showtimeId, seats) {
   const uniqueSeats = [...new Set(seats)];
 
   // Check seat availability
-  const availableSeats = await getSeats(showtimeId);
-
-  const free = availableSeats
+  const free = (await getSeats(showtimeId))
     .filter(s => s.status === "available")
     .map(s => s.id);
 
-  const unavailable = uniqueSeats.filter(
-    seat => !free.includes(seat)
-  );
+  const unavailable = uniqueSeats.filter(seat => !free.includes(seat));
 
   if (unavailable.length) {
-    throw new Error(
-      `These seats are not available: ${unavailable.join(", ")}`
-    );
+    throw new Error(`These seats are not available: ${unavailable.join(", ")}`);
   }
 
   // Replace the old seats for the same showtime
   const cart = getCart().filter(
-    c => c.showtimeId !== show.id
+    c => !(c.showtimeId === show.id && c.date === show.date)
   );
 
   cart.push({
@@ -185,6 +179,7 @@ async function addToCart(showtimeId, seats) {
 
   save("cart", cart);
 }
+
 function updateCartCount() {
   const badge = document.getElementById("cartCount");
   if (badge) badge.textContent = getCart().reduce((n, c) => n + c.seats.length, 0);
@@ -246,13 +241,11 @@ async function checkout(customer, paymentMethod, code = "") {
   const totals = await getTotals(code);
   const created = cart.map((item, i) => {
     const reference = "MVX-" + String(Date.now() + i).slice(-6);
-    const price = item.price * item.seats.length;
-    // fee on the first booking, discount split by price
-    const fee = i === 0 ? totals.bookingFee : 0;
-    const discount = totals.discount * price / totals.subtotal;
+    // discount and fee go on the first booking
+    const extra = i === 0 ? totals.bookingFee - totals.discount : 0;
     return { ...item, id: reference, reference, qrCode: reference, userId: user.id,
       customer, paymentMethod, status: "upcoming",
-      total: price + fee - discount, createdAt: new Date().toISOString() };
+      total: item.price * item.seats.length + extra, createdAt: new Date().toISOString() };
   });
   save("bookings", [...load("bookings", []), ...created]);
   clearCart();
