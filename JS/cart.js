@@ -134,7 +134,7 @@ $('checkout').addEventListener('click', async function(e) {
         localStorage.removeItem('promo');
 
         window.location.href =
-            'confirmation.html?ref=' +
+            'checkout.html?ref=' +
             created.map(b => b.reference).join(',');
 
     } catch (err) {
