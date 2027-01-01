@@ -751,7 +751,7 @@
       "language": "English",
       "durationMinutes": null,
       "year": 2027,
-      "releaseDate": "2027-12-15",
+      "releaseDate": "2027-01-25",
       "rating": null,
       "voteCount": 0,
       "audienceScore": null,
@@ -1260,6 +1260,138 @@
       "trailerUrl": "https://www.youtube.com/watch?v=eQ8vKQBJY78",
       "director": null,
       "cast": []
+    },
+    {
+      "id": "621304",
+      "title": "Children of Blood and Bone",
+      "titleAr": null,
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Adventure"
+      ],
+      "language": "English",
+      "durationMinutes": 146,
+      "year": 2027,
+      "releaseDate": "2027-01-04",
+      "rating": null,
+      "voteCount": 0,
+      "audienceScore": null,
+      "popularity": 88.92,
+      "ageRating": "PG-13",
+      "format": "IMAX Laser",
+      "status": "coming_soon",
+      "overview": "A young woman sets out to bring back the magic that was taken from her people in the kingdom of Orisha.",
+      "overviewAr": null,
+      "posterUrl": "Imgss/children.webp",
+      "backdropUrl": "",
+      "trailerUrl": null,
+      "director": "Gina Prince-Bythewood",
+      "cast": [
+        {
+          "name": "Thuso Mbedu",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Damson Idris",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Amandla Stenberg",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "1401586",
+      "title": "Sonic the Hedgehog 4",
+      "titleAr": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Family"
+      ],
+      "language": "English",
+      "durationMinutes": null,
+      "year": 2027,
+      "releaseDate": "2027-01-11",
+      "rating": null,
+      "voteCount": 0,
+      "audienceScore": null,
+      "popularity": 88.92,
+      "ageRating": null,
+      "format": "Dolby Cinema",
+      "status": "coming_soon",
+      "overview": "Sonic and his friends race through time to stop Dr. Robotnik from rewriting history.",
+      "overviewAr": null,
+      "posterUrl": "https://cdn.district.in/movies-assets/images/cinema/sonic-4-3bfbb760-f496-11f1-8544-7d9b62f59158.jpg",
+      "backdropUrl": "",
+      "trailerUrl": null,
+      "director": "Jeff Fowler",
+      "cast": [
+        {
+          "name": "Ben Schwartz",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Kristen Bell",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Idris Elba",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "421892",
+      "title": "Shrek 5",
+      "titleAr": null,
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "language": "English",
+      "durationMinutes": null,
+      "year": 2027,
+      "releaseDate": "2027-01-18",
+      "rating": null,
+      "voteCount": 0,
+      "audienceScore": null,
+      "popularity": 88.92,
+      "ageRating": "PG",
+      "format": "Standard",
+      "status": "coming_soon",
+      "overview": "Shrek, Donkey and Fiona head to a big new city to bring home Felicia, who left the swamp to learn magic.",
+      "overviewAr": null,
+      "posterUrl": "Imgss/shrek.webp",
+      "backdropUrl": "",
+      "trailerUrl": null,
+      "director": "Walt Dohrn, Conrad Vernon",
+      "cast": [
+        {
+          "name": "Mike Myers",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Eddie Murphy",
+          "role": null,
+          "imageUrl": null
+        },
+        {
+          "name": "Cameron Diaz",
+          "role": null,
+          "imageUrl": null
+        }
+      ]
     }
   ],
   "banners": [
