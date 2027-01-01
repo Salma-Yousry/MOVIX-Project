@@ -26,7 +26,7 @@ async function getDB() {
 async function getMovies({ search = "", category = "All Films", language, minRating = 0,
   status, sort = "popularity", page = 1, limit = 6 } = {}) {
   const list = (await getDB()).movies.filter(m =>
-    m.title.toLowerCase().includes(search.toLowerCase()) &&
+    (m.title.toLowerCase().includes(search.toLowerCase()) || (m.titleAr || "").includes(search)) &&
     (category === "All Films" || m.genres.includes(category) ||
       m.format === category || m.language === category) &&
     (!language || m.language === language) &&
@@ -92,7 +92,7 @@ async function addToCart(showtimeId, seats) {
   const free = (await getSeats(showtimeId)).filter(s => s.status === "available").map(s => s.id);
   if (!seats.every(s => free.includes(s))) throw new Error("Seat not available");
   const show = await findShow(showtimeId);
-  const cart = getCart().filter(c => c.showtimeId !== show.id);
+  const cart = getCart().filter(c => !(c.showtimeId === show.id && c.date === show.date));
   cart.push({ showtimeId: show.id, movieId: show.movieId, branchId: show.branchId,
     hallId: show.hallId, date: show.date, time: show.time, format: show.format,
     price: show.price, seats: [...new Set(seats)] });
@@ -154,13 +154,11 @@ async function checkout(customer, paymentMethod, code = "") {
   const totals = await getTotals(code);
   const created = cart.map((item, i) => {
     const reference = "MVX-" + String(Date.now() + i).slice(-6);
-    const price = item.price * item.seats.length;
-    // fee on the first booking, discount split by price
-    const fee = i === 0 ? totals.bookingFee : 0;
-    const discount = totals.discount * price / totals.subtotal;
+    // discount and fee go on the first booking
+    const extra = i === 0 ? totals.bookingFee - totals.discount : 0;
     return { ...item, id: reference, reference, qrCode: reference, userId: user.id,
       customer, paymentMethod, status: "upcoming",
-      total: price + fee - discount, createdAt: new Date().toISOString() };
+      total: item.price * item.seats.length + extra, createdAt: new Date().toISOString() };
   });
   save("bookings", [...load("bookings", []), ...created]);
   clearCart();

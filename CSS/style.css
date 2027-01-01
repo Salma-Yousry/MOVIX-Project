@@ -1,0 +1,202 @@
+
+:root {
+  --primary-color: #8B1538; --primary-dark: #670024;
+  --bg-color: #FFFFFF; --surface-color: #FFFFFF;
+  --text-color: #1C1B1F; --secondary-text: #57535A;
+  --border-color: #E2E0E3; --light-pink: #FBE8EE;
+  --hover-gray: #F2F1F3; --input-bg: #FFFFFF;
+  --navbar-height: 65px;
+}
+body.dark-mode {
+  --bg-color: #1C1B1F; --surface-color: #252329;
+  --text-color: #FFFFFF; --secondary-text: #E2E0E3;
+  --border-color: #57535A; --light-pink: #670024;
+  --hover-gray: #353238; --input-bg: #29272D;
+}
+
+* { 
+  margin: 0; padding: 0; 
+  box-sizing: border-box; }
+html { 
+  scroll-behavior: smooth; 
+  scroll-padding-top: var(--navbar-height); }
+body { 
+  background: var(--bg-color); 
+  color: var(--text-color); 
+  font-family: Arial, sans-serif; 
+  transition: background-color 0.3s, color 0.3s; }
+
+[hidden] { display: none !important; }
+
+/*navbar*/
+.navbar { 
+  position: sticky; top: 0; z-index: 100; 
+  background: var(--surface-color); 
+  border-bottom: 1px solid var(--border-color); }
+
+/*here it is relative due to menue*/
+.nav-inner { 
+  position: relative; display: flex; 
+  align-items: center; justify-content: space-between; 
+  min-height: var(--navbar-height); padding: 10px 15px; }
+
+.nav-actions { 
+  display: flex; align-items: center; gap: 8px; }
+.logo { 
+  display: flex; align-items: center; 
+  gap: 8px; text-decoration: none; 
+  color: var(--text-color); font: 700 24px 'Cormorant Garamond', serif; }
+.logo img { width: 22px; height: 22px; }
+
+/*menue*//*mobile mode*/
+.nav-links { 
+  display: none; position: absolute; 
+  top: 100%; left: 0; right: 0; 
+  flex-direction: column; 
+  gap: 16px; padding: 15px; 
+  background: var(--surface-color); 
+  border-bottom: 1px solid var(--border-color); }
+
+
+.nav-links.open { display: flex; }/*will be activated in js*/
+.nav-links a { 
+  color: var(--text-color); text-decoration: none; 
+  font-size: 13px; transition: color 0.3s; }
+.nav-links a:hover, .nav-links a.active { 
+  color: var(--primary-color); 
+  font-weight: 600; 
+  text-decoration: underline; 
+  text-underline-offset: 6px; }
+
+/* Search*/
+.search-wrap { 
+  display: none; /*mobile first*/
+  position: absolute; 
+  top: 100%; 
+  left: 15px; right: 15px; }
+.search-wrap.open { display: block; }/*will be activated in js*/
+.search-box { 
+  display: flex; align-items: center; 
+  gap: 10px; height: 40px; 
+  padding: 0 12px; 
+  background: var(--input-bg); 
+  border: 1px solid var(--border-color); 
+  border-radius: 25px; transition: all 0.3s; }
+.search-box:focus-within { 
+  border-color: var(--primary-color); 
+  box-shadow: 0 0 0 2px rgba(139, 21, 56, 0.12); }
+.search-box input { 
+  flex: 1; min-width: 0; 
+  border: none; outline: none; 
+  background: transparent; 
+  color: var(--text-color); }
+.search-results { 
+  list-style: none; 
+  max-height: 420px; overflow-y: auto;
+  background: var(--surface-color); }
+.search-results:not(:empty) { 
+  border: 1px solid var(--border-color); 
+  border-radius: 12px; 
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15); }
+.search-results a { 
+  display: flex; 
+  align-items: center; 
+  gap: 10px; padding: 8px 12px; 
+  color: var(--text-color); 
+  text-decoration: none; 
+  border-bottom: 1px solid var(--border-color); }
+.search-results a:hover { background: var(--hover-gray); }
+.search-results img, .no-poster { 
+  width: 44px; height: 48px; 
+  flex-shrink: 0; object-fit: cover; 
+  border-radius: 6px; background: var(--border-color); }
+/*> arrow in search result*/
+.search-results i { margin-left: auto; }
+.movie-info { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 4px; min-width: 0; }
+.movie-title { font-size: 14px; font-weight: bold; }
+.movie-meta { 
+  display: flex; gap: 12px; 
+  font-size: 12px; color: var(--secondary-text); }
+.search-results .see-all { 
+  justify-content: center; 
+  color: var(--primary-color); 
+  font-size: 13px; }
+.search-results .see-all i { margin-left: 0; }
+.message { padding: 10px; font-size: 13px; }
+
+/* Btn & Cart */
+.icon-btn, .cart {
+   display: flex; align-items: center; 
+   justify-content: center; width: 38px; 
+   height: 38px; border-radius: 50%; 
+   cursor: pointer; transition: all 0.3s; }
+.icon-btn { 
+  border: 1px solid var(--border-color); 
+  background: transparent; 
+  color: var(--text-color); }
+.icon-btn:hover { 
+  background: var(--hover-gray); }
+
+/*light & dark icons*/
+#sun-icon { display: none; }
+body.dark-mode #sun-icon { display: block; }
+body.dark-mode #theme-icon { display: none; }
+
+/*mobile mode*/
+.my-tickets, .sign-in { display: none; }
+
+/* Cart */
+.cart { 
+  position: relative; 
+  background: var(--light-pink); 
+  color: var(--primary-color); }
+body.dark-mode .cart { color: white; }
+.cart:hover { 
+  transform: translateY(-2px); 
+  background: var(--primary-dark); 
+  color: white; }
+.cart-count { /*⚠️tell agreement with salma */
+  position: absolute; 
+  top: -5px; right: -4px; 
+  width: 18px; height: 18px; 
+  border-radius: 50%; 
+  background: var(--primary-color); 
+  color: white; font-size: 10px; 
+  text-align: center; line-height: 18px; }
+
+/* Responsive-Desktop*/
+@media (min-width: 1024px) {
+  .nav-inner { padding: 10px 22px; }
+  .nav-links { 
+    display: flex; 
+    position: static; /*in mobile it was absolute*/
+    flex-direction: row; 
+    margin: 0 auto 0 30px; 
+    padding: 0; border: none; }
+  .nav-links .mobile-only, /*signin & tickets*/
+  #menu-toggle, #search-toggle { display: none; }
+  
+  .search-wrap { display: block; position: relative; top: 0; left: 0; right: 0; width: 180px; }
+  .search-results { position: absolute; top: 45px; right: 0; width: 280px; }
+  
+  .my-tickets, .sign-in { 
+    display: flex; gap: 6px; 
+    padding: 9px 10px; 
+    border: 1px solid var(--border-color); 
+    border-radius: 8px; color: var(--text-color); 
+    text-decoration: none; font-size: 12px; 
+    white-space: nowrap; transition: all 0.3s; }
+  .my-tickets:hover { 
+    background: var(--hover-gray); 
+    color: var(--primary-color); }
+  .sign-in:hover { 
+    border-color: var(--primary-color); 
+    color: var(--primary-color); }
+}
+/* Responsive-larger-Desktop*/
+@media (min-width: 1220px) { 
+  .search-wrap { width: 245px; } 
+}
