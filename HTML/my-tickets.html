@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="only light">
+  <meta name="darkreader-lock">
+  <title>MOVIX | My Tickets</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Lato:wght@400;700&family=Source+Code+Pro:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/my-tickets.css">
+</head>
+<body>
+  <main class="tickets-page">
+    <header class="tickets-header">
+      <div>
+        <h1>My Tickets</h1>
+        <p>Manage your upcoming cinema passes and past booking history.</p>
+      </div>
+      <div class="tabs">
+        <button type="button" class="tab" data-tab="upcoming" aria-pressed="true">Upcoming (0)</button>
+        <button type="button" class="tab" data-tab="previous" aria-pressed="false">Previous (0)</button>
+      </div>
+    </header>
+
+    <p class="message" id="message" role="status">Loading…</p>
+    <section id="list" aria-label="Your bookings"></section>
+  </main>
+
+  <template id="card-template">
+    <article class="card">
+      <img class="poster" alt="">
+      <div class="info">
+        <div class="meta">
+          <span class="badge"></span>
+          <span class="ref"></span>
+        </div>
+        <h2></h2>
+        <p class="when"></p>
+        <p class="seats"></p>
+      </div>
+      <a class="btn">View QR Pass</a>
+    </article>
+  </template>
+
+  <script src="../js/api.js"></script>
+  <script src="../js/my-tickets.js"></script>
+</body>
+</html>
