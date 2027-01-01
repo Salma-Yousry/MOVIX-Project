@@ -1,6 +1,6 @@
 async function getmovies() {
 
-    let response = await fetch("movix_db.json");
+    let response = await fetch("../Data/movix_db.json");
 
     let ress = await response.json();
 
