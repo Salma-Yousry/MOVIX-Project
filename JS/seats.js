@@ -170,6 +170,10 @@ async function loadSeats() {
   currentShow = await findShow(showtimeId);
 
   if (!currentShow) return;
+// Keep the selected showtime in the URL
+  const url = new URL(window.location.href);
+  url.searchParams.set("showtimeId", showtimeId);
+  history.replaceState(null, "", url);
 
   displayMovie();
 
@@ -421,7 +425,7 @@ async function initSeatsPage() {
     // Load dates and showtimes
     await loadDates();
 
-    changeTicketCount(2);
+    
 
   } catch (error) {
     console.error(error);
@@ -446,33 +450,10 @@ function showToast(message, type = "success", duration = 3000) {
     }, duration);
   });
 }
-const themeButton = document.getElementById("themeToggle");
+
 
 // Load saved theme
-let savedTheme = localStorage.getItem("movixTheme") || "light";
 
-function applyTheme(theme) {
-  document.documentElement.setAttribute("data-theme", theme);
-
-  themeButton.textContent =
-    theme === "dark" ? "☀️" : "🌙";
-
-  localStorage.setItem("movixTheme", theme);
-}
-
-// Apply theme when page loads
-applyTheme(savedTheme);
-
-// Toggle theme
-themeButton.addEventListener("click", () => {
-  const currentTheme =
-    document.documentElement.getAttribute("data-theme");
-
-  const newTheme =
-    currentTheme === "dark" ? "light" : "dark";
-
-  applyTheme(newTheme);
-});
 
 
 updateCartCount();

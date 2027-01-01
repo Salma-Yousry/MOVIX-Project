@@ -73,7 +73,7 @@ registerForm.addEventListener("submit", async function (e) {
 
             const params = new URLSearchParams(window.location.search);
 
-            const nextPage = params.get("next") || "home.html";
+            const nextPage = params.get("next") || "index.html";
 
 
             window.location.href =
@@ -116,5 +116,5 @@ themeBtn.addEventListener("click", function () {
   applyTheme(theme);
 });
 
-const next = new URLSearchParams(location.search).get("next") || "home.html";
+const next = new URLSearchParams(location.search).get("next") || "index.html";
 document.querySelector(".sign_in a").href = `login.html?next=${encodeURIComponent(next)}`;

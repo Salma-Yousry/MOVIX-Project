@@ -131,8 +131,16 @@ async function getSeats(showtimeId) {
 
 // ---------- Cart ----------
 const getCart = () => load("cart", []).filter(c => c.date >= day());
-const removeFromCart = index => save("cart", getCart().filter((_, i) => i !== index));
-const clearCart = () => save("cart", []);
+
+const removeFromCart = index => {
+    save("cart", getCart().filter((_, i) => i !== index));
+    updateCartCount();
+};
+
+const clearCart = () => {
+    save("cart", []);
+    updateCartCount();
+};
 
 // adding the same showtime again replaces its seats
 async function addToCart(showtimeId, seats) {
@@ -178,12 +186,26 @@ async function addToCart(showtimeId, seats) {
   });
 
   save("cart", cart);
+  updateCartCount()
 }
 
 function updateCartCount() {
-  const badge = document.getElementById("cartCount");
-  if (badge) badge.textContent = getCart().reduce((n, c) => n + c.seats.length, 0);
+
+    const badge = document.getElementById("cart-count");
+
+    if (!badge) return;
+
+    const total = getCart().reduce((sum, item) => {
+        return sum + item.seats.length;
+    }, 0);
+
+    badge.textContent = total;
+
+    badge.hidden = total === 0;
 }
+
+// Update cart count when page loads
+updateCartCount();
 
 
 async function getTotals(code = "") {

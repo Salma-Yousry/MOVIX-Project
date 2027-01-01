@@ -154,7 +154,7 @@ document.getElementById("continue-booking").onclick = function () {
         }
     }
 
-    alert("Choose your date");
+showToast("Choose your date");
 
 };
 
@@ -166,11 +166,7 @@ getdata();
 
 
 // dark mode
-let darkLight = document.querySelector(".dark-light");
 
-darkLight.addEventListener("click", function() {
-    document.body.classList.toggle("light-mode");
-});
 
 
 // boock ticket button
@@ -180,3 +176,9 @@ document.querySelector(".book-tickets").onclick = function ()
 ({ behavior: "smooth"});
 
 };
+function showToast(message) {
+  const toast = document.getElementById("toast");
+  toast.textContent = message;
+  toast.classList.add("show");
+  setTimeout(() => toast.classList.remove("show"), 3000);
+}

@@ -6,165 +6,10 @@
 body {
 background-color: var(--film-description-background);
 }
-header>div>div{
-    display: flex;
-    margin-right: 20px;
-}
-header>div>div>p{
-    padding-left: 7px;
-    color: var(--white-color);
-}
-
-header>div>div>i{
-     color:var(--primary-color);
-}
-
-header{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color:var(--header-bg);
-        border-bottom: 1px solid var(--white-transparent);
-    min-height: 60px;
-    width: 100%;
-   padding: 10px 20px;
-   position: sticky;
-top: 0;
-z-index: 1000;
-}
-header>div>nav>a:hover{
-  color: var(--primary-color);
-  border-bottom:1px solid var(--primary-color) ;
-}
-
-
-header>div>nav>a{
-    text-decoration: none;
-    color: var(--nav-text);
-    margin: 10px;
-}
-
-.left-side{
-    display: flex;
-        align-items: center;
-
-}
-.left-side>div>i{
-        transform: scaleY(1.5);
-
-}
-
-.rigt-side{ 
-display: flex;
-justify-content: center;
-align-items: center;
-
-}
-.dark-light{
-    background-color: black;
-    border: 1px solid color-mix(in srgb, var(--white-color) 79.7%, transparent);
-    border-radius: 50%;
-    min-height:30px;
-    width: 30px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-
-}
-.dark-light i{
-    color: color-mix(in srgb, var(--white-color) 90.6%, transparent);
-        font-size: 12px;
-
-
-}
-.my-tickets{
-    display: flex;
-     color: var(--white-color); 
-     font-size: 13px;
-}
-.cart-bag{
-    background-color: var(--cart-bg);
-    border-radius: 50%;
-    min-height:30px;
-    width: 30px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-}
-.cart-bag>i{
-    color: var(--white-color);
-font-size: 12px;
-
-}
-
-.menu-icon {
-    display: none;
-    font-size: 20px;
-    cursor: pointer;
-}
-
-
-.dark-light,
-.cart-bag {
-    flex-shrink: 0;
-}
-
-/* لو عرض الشاشه اقل من 1024 اعمل كدا */
-@media (max-width: 1024px) {
-
-    header {
-        padding: 10px 15px;
-    }
-
-    header > div > nav > a {
-        margin: 5px;
-        font-size: 14px;
-    }
-
-    header > div > div {
-        margin-right: 10px;
-    }
-
-    .my-tickets span {
-        display: none;
-    }
-
-}
 
 
 
-@media (max-width: 768px) {
 
-    header {
-        padding: 10px;
-    }
-
-    .left-side nav {
-        display: none;
-    }
-
-    .menu-icon {
-        display: flex;
-        align-items: center;
-    }
-
-    .rigt-side {
-        gap: 10px;
-    }
-/* شيلنا ال Margin عشان فيه gap */
-    header > div > div {
-        margin-right: 0;
-    }
-/* كدا مديناها pading 7 ف شيلنا كلمه التذكره ف هشيل بقا padding */
-/* حطيته important لانه كتبته inline  */
-    .my-tickets i {
-        padding-right: 0 !important;
-    }
-}
-
-/* end css of header */
 
 
 /* back ground of poster */
@@ -767,3 +612,12 @@ border:  1px solid var(--white-transparent);
     aspect-ratio: 16 / 9;
     border: none;
 }
+
+
+.toast {
+  position: fixed; top: 90px; left: 50%; transform: translateX(-50%);
+  z-index: 200; padding: 14px 24px; border-radius: 12px;
+  background: #cc9a06; color: white; text-align: center;
+  opacity: 0; visibility: hidden; transition: 0.3s;
+}
+.toast.show { opacity: 1; visibility: visible; }

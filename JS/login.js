@@ -74,7 +74,7 @@ loginForm.addEventListener("submit", async function(e) {
         // Navigate after 3 seconds
         setTimeout(function() {
            const params = new URLSearchParams(window.location.search);
-const nextPage = params.get("next") || "home.html";
+const nextPage = params.get("next") || "index.html";
 
 window.location.href = nextPage;
         }, 3000);
@@ -111,5 +111,5 @@ themeBtn.addEventListener("click", function () {
   applyTheme(theme);
 });
 
-const next = new URLSearchParams(location.search).get("next") || "home.html";
-document.querySelector(".home-page a").href = `register.html?next=${encodeURIComponent(next)}`;
+const next = new URLSearchParams(location.search).get("next") || "index.html";
+document.querySelector(".index-page a").href = `register.html?next=${encodeURIComponent(next)}`;

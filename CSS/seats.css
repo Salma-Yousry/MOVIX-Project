@@ -400,57 +400,6 @@ aside h2 {
 /* navbar */
 /* NAVBAR */
 
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 18px 6%;
-  background: var(--nav-bg);
-  border-bottom: 1px solid var(--border-color);
-  transition: 0.3s;
-  
- 
-}
-
-.nav-left logo {
-  font-family: Georgia, serif;
-  font-size: 25px;
-  font-weight: bold;
-  color: var(--text-color);
-  text-decoration: none;
-}
-
-.nav-left  i {
-  color: #8a1538;
-}
-
-.nav-left {
-  display: flex;
-  align-items: center;
-  gap: 50px;
- 
-
-}
-
-.nav-left a {
-  text-decoration: none;
-  color: var(--text-color);
-  font-size: 15px;
-  transition: 0.3s;
-}
-.nav-left .logo-text{
-  font-size: 20px;
-}
-
-.nav-left a:hover {
-  color: #8a1538;
-}
-
-.nav-actions {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-}
 
 .theme-btn,
 /* ================================

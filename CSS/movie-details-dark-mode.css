@@ -1,21 +1,11 @@
-:root
-{
---header-bg:#161618;
---nav-text:#B3B3B5;
---primary-color: #FC8FA4;
---text-color: #F5F5F5;
---cart-bg: #680023;
-/* --border-color: #303032; */
---border-color: #B3B3B5;
---film-back-ground:#232227;
---white-color: #FFFFFF;
---film-description-background:#131215;
---white-transparent: rgba(255, 255, 255, 0.466);
---cinema-hover:#4f4f4f;
---green:rgb(112, 208, 150);
-}
+/* =================================
+   MOVIX MOVIE DETAILS THEME
+   Same theme system as HOME
+================================= */
 
-body.light-mode {
+/* LIGHT MODE - Default */
+
+:root {
     --header-bg: #FFFFFF;
     --nav-text: #555555;
     --primary-color: #891337;
@@ -27,10 +17,27 @@ body.light-mode {
     --film-description-background: #F8F7F5;
     --white-transparent: rgba(0, 0, 0, 0.2);
     --cinema-hover: #FCF7F9;
+    --green: rgb(112, 208, 150);
 }
-body.light-mode .cinema-time:hover {
+
+/* DARK MODE */
+
+body.dark-mode {
+    --header-bg: #161618;
+    --nav-text: #B3B3B5;
+    --primary-color: #FC8FA4;
+    --text-color: #F5F5F5;
+    --cart-bg: #680023;
+    --border-color: #B3B3B5;
+    --film-back-ground: #232227;
+    --white-color: #FFFFFF;
+    --film-description-background: #131215;
+    --white-transparent: rgba(255, 255, 255, 0.466);
+    --cinema-hover: #4f4f4f;
+}
+
+/* Selected elements */
+
+body.dark-mode .cinema-time:hover {
     border-color: var(--primary-color);
-}
-body.light-mode .dark-light{
-    background-color: transparent;
 }
