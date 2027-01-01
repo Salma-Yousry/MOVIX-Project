@@ -1,11 +1,27 @@
-/* =================================
-   MOVIX MOVIE DETAILS THEME
-   Same theme system as HOME
-================================= */
+:root
+{
+--header-bg:#161618;
+--nav-text:#B3B3B5;
+--primary-color: #FC8FA4;
+--text-color: #F5F5F5;
+--cart-bg: #680023;
+--border-color: #303032;
+--border-color: #B3B3B5;
+--film-back-ground:#232227;
+--white-color: #FFFFFF;
+--film-description-background:#131215;
+--white-transparent: rgba(255, 255, 255, 0.466);
+--cinema-hover:#4f4f4f;
+--green:rgb(112, 208, 150);
+--input-background:#1C1C1E;
+--input-border:#303032;
+  --button-text: #FFFFFF;
+    --rating-bg: #171717;
+    --rating-text: #FFFFFF;
+    --format-text: #ffffff;
+}
 
-/* LIGHT MODE - Default */
-
-:root {
+body.light-mode {
     --header-bg: #FFFFFF;
     --nav-text: #555555;
     --primary-color: #891337;
@@ -17,27 +33,100 @@
     --film-description-background: #F8F7F5;
     --white-transparent: rgba(0, 0, 0, 0.2);
     --cinema-hover: #FCF7F9;
-    --green: rgb(112, 208, 150);
+    --input-background: #F5F4F2;
+--input-border: #E1E1E1;
+--button-text: #FFFFFF;
+--rating-bg: #FFFFFF;
+--rating-text: #191919;
+--format-text: #FFFFFF;
 }
-
-/* DARK MODE */
-
-body.dark-mode {
-    --header-bg: #161618;
-    --nav-text: #B3B3B5;
-    --primary-color: #FC8FA4;
-    --text-color: #F5F5F5;
-    --cart-bg: #680023;
-    --border-color: #B3B3B5;
-    --film-back-ground: #232227;
-    --white-color: #FFFFFF;
-    --film-description-background: #131215;
-    --white-transparent: rgba(255, 255, 255, 0.466);
-    --cinema-hover: #4f4f4f;
-}
-
-/* Selected elements */
-
-body.dark-mode .cinema-time:hover {
+body.light-mode .cinema-time:hover {
     border-color: var(--primary-color);
+}
+body.light-mode .dark-light{
+    background-color: transparent;
+}
+body.light-mode Input{
+    background-color: #e8e8e8;
+}
+
+/* Search Box */
+body.light-mode .title-search {
+    background-color: #F5F4F2;
+    border: 1px solid #E1E1E1;
+    color: #555555;
+}
+
+body.light-mode .title-search input {
+    background-color: transparent;
+    color: #191919;
+}
+
+body.light-mode .title-search input::placeholder {
+    color: #777777;
+}
+
+/* Select */
+body.light-mode select {
+    background-color: #FFFFFF;
+    color: #191919;
+    border: 1px solid #E1E1E1;
+    color-scheme: light;
+}
+
+/* Select Options */
+body.light-mode select option {
+    background-color: #FFFFFF;
+    color: #191919;
+}
+
+body.light-mode select:focus {
+    border-color: var(--primary-color);
+}
+
+/* Movie Rating */
+body.light-mode .movie-rating {
+    background-color: #FFFFFF;
+    color: #191919;
+}
+
+/* Movie Format */
+body.light-mode .movie-format {
+    background-color: #891337;
+    color: #FFFFFF;
+}
+body.light-mode .cart {
+    color: var(--primary-color);
+}
+
+body.light-mode .cart-count {
+    color: #FFFFFF;
+}
+
+body.light-mode .movie-meta {
+    color: var(--nav-text);
+}
+
+body.light-mode #continue-booking {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+}
+
+body.light-mode .date:has(input:checked) {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #FFFFFF;
+}
+
+body.light-mode .cinema-time:has(input:checked) {
+    background-color: var(--cart-bg);
+    border-color: var(--primary-color);
+}
+
+body.light-mode .cinema-time:has(input:checked) h3 {
+    color: var(--primary-color);
+}
+
+body.light-mode .actor {
+    color: var(--nav-text);
 }
