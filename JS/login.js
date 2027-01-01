@@ -73,7 +73,10 @@ loginForm.addEventListener("submit", async function(e) {
 
         // Navigate after 3 seconds
         setTimeout(function() {
-            window.location.href = "../home/home.html";
+           const params = new URLSearchParams(window.location.search);
+const nextPage = params.get("next") || "home.html";
+
+window.location.href = nextPage;
         }, 3000);
 
     } catch(error) {
@@ -107,3 +110,6 @@ themeBtn.addEventListener("click", function () {
   localStorage.setItem("movixTheme", theme);
   applyTheme(theme);
 });
+
+const next = new URLSearchParams(location.search).get("next") || "home.html";
+document.querySelector(".home-page a").href = `register.html?next=${encodeURIComponent(next)}`;

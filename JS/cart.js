@@ -3,6 +3,8 @@
   var template = layout.querySelector('.cart-item');
   var $ = id => document.getElementById(id);
 
+ 
+
   var db;
   try { db = await getDB(); }
   catch (err) {
@@ -16,7 +18,7 @@
   list.style.cssText = 'display:grid;gap:16px;align-content:start';
   template.replaceWith(list);
 
-  var code = sessionStorage.getItem('promo') || '';
+  var code = localStorage.getItem('promo') || '';
   $('promo').value = code;
 
   var money = n => new Intl.NumberFormat('en-US', { style: 'currency', currency: db.settings.currency }).format(n);
@@ -34,7 +36,10 @@
     var free = (await getSeats(item.showtimeId))
       .filter(s => s.status === 'available' && !item.seats.includes(s.id));
     var lastRow = item.seats.at(-1)[0];
-    var next = free.find(s => s.row === lastRow) ?? free[0];
+    var lastNum = Number(item.seats.at(-1).slice(1));
+var next = free
+  .filter(s => s.row === lastRow)
+  .sort((a, b) => Math.abs(a.number - lastNum) - Math.abs(b.number - lastNum))[0] ?? free[0];
 
     var card = template.cloneNode(true);
     var q = id => card.querySelector('#' + id);
@@ -49,12 +54,20 @@
     q('minus').disabled = item.seats.length <= 1;
     q('plus').disabled = !next;
 
-    var changeSeats = async seats => {
-      try {
-        await addToCart(item.showtimeId, seats);
-        await render();
-      } catch (err) { say(err.message); }
-    };
+  var changeSeats = async seats => {
+  try {
+    await addToCart(item.showtimeId, seats);
+
+    updateCartCount();
+
+    await render();
+
+  } catch (err) {
+    say(err.message);
+  }
+};
+
+
     q('minus').onclick = () => changeSeats(item.seats.slice(0, -1));
     q('plus').onclick = () => changeSeats([...item.seats, next.id]);
     q('remove').onclick = async () => {
@@ -82,26 +95,55 @@
 
   $('apply').onclick = async () => {
     code = $('promo').value.trim().toUpperCase();
-    sessionStorage.setItem('promo', code);
+  localStorage.setItem('promo', code);
     await render();
   };
+var busy = false;
 
-  var busy = false;
-  $('checkout').onclick = async e => {
+$('checkout').addEventListener('click', async function(e) {
+
     e.preventDefault();
-    if (busy) return;
-    busy = true;
-    try {
-      var user = currentUser();
-      var created = await checkout(
-        { fullName: user?.fullName, email: user?.email }, 'card', code);
-      sessionStorage.removeItem('promo');
-      location.href = 'confirmation.html?ref=' + created.map(b => b.reference).join(',');
-    } catch (err) {
-      say(err.message);
-      busy = false;
-    }
-  };
 
+    var user = currentUser();
+
+    // لو اليوزر مش عامل Login
+    if (!user) {
+
+        window.location.href =
+            'register.html?next=cart.html';
+
+        return;
+    }
+
+    // لو عامل Login
+    if (busy) return;
+
+    busy = true;
+
+    try {
+
+        var created = await checkout(
+            {
+                fullName: user.fullName,
+                email: user.email
+            },
+            'card',
+            code
+        );
+
+        localStorage.removeItem('promo');
+
+        window.location.href =
+            'confirmation.html?ref=' +
+            created.map(b => b.reference).join(',');
+
+    } catch (err) {
+
+        say(err.message);
+        busy = false;
+
+    }
+
+});
   await render();
 })();

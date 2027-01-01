@@ -39,8 +39,7 @@ let currentShow = null;
 let selectedSeats = [];
 let ticketCount = 2;
 
-// Temporary testing
-let testShowtimeId = null;
+
 
 // 4. Format price
 function formatPrice(price) {
@@ -117,13 +116,12 @@ async function loadDates() {
     totalElement.textContent = "$0.00";
     return;
   }
-
-  const preferredId = initialShowtimeId || testShowtimeId;
+const preferredId = initialShowtimeId;
 
 const preferredShow = preferredId
   ? showtimes.find(show => show.id === preferredId)
   : null;
-
+  
   dateSelect.value = preferredShow
     ? preferredShow.date
     : dates[0];
@@ -173,17 +171,37 @@ async function loadSeats() {
 
   if (!currentShow) return;
 
-  selectedSeats = [];
-
   displayMovie();
 
+  // Get available seats
   const seats = await getSeats(showtimeId);
 
+  // Find existing booking in cart for this showtime
+  const cartItem = getCart().find(
+    item => item.showtimeId === showtimeId
+  );
+
+  // Restore previously selected seats
+  const availableIds = new Set(
+    seats
+      .filter(seat => seat.status === "available")
+      .map(seat => seat.id)
+  );
+
+  selectedSeats = cartItem
+    ? cartItem.seats.filter(id => availableIds.has(id))
+    : [];
+
+  // Restore ticket count
+  ticketCount = cartItem
+    ? Math.max(1, selectedSeats.length)
+    : 2;
+
+  // Update seat display
   renderSeats(seats);
 
   updateSummary();
 }
-
 
 // 11. Draw seats
 function renderSeats(seats) {
@@ -203,7 +221,6 @@ function renderSeats(seats) {
     const rowElement = document.createElement("div");
     rowElement.className = "row";
 
-    // Row letter
     const label = document.createElement("b");
     label.textContent = rowName;
 
@@ -215,19 +232,22 @@ function renderSeats(seats) {
       button.type = "button";
       button.textContent = seat.number;
       button.className = "seat";
-
       button.title = seat.id;
 
       if (seat.status === "occupied") {
         button.classList.add("occupied");
         button.disabled = true;
       } else {
+        // Restore selected seats
+        if (selectedSeats.includes(seat.id)) {
+          button.classList.add("selected");
+        }
+
         button.addEventListener("click", () => {
           toggleSeat(seat.id, button);
         });
       }
 
-      // Add aisle after seat number 5
       if (seat.number === 5) {
         button.classList.add("aisle");
       }
@@ -238,7 +258,6 @@ function renderSeats(seats) {
     seatsContainer.appendChild(rowElement);
   });
 }
-
 
 // 12. Select / unselect seats
 function toggleSeat(seatId, button) {
@@ -301,16 +320,11 @@ async function renderCurrentSeats() {
   if (!currentShow) return;
 
   const seats = await getSeats(currentShow.id);
+
   renderSeats(seats);
 
-  // Restore selected seats
-  document.querySelectorAll(".seat").forEach(button => {
-    if (selectedSeats.includes(button.title)) {
-      button.classList.add("selected");
-    }
-  });
+  updateSummary();
 }
-
 
 // 15. Buttons events
 plusButton.addEventListener("click", () => {
@@ -341,7 +355,6 @@ timeSelect.addEventListener("change", async () => {
 // 17. Continue to Cart
 continueButton.addEventListener("click", async () => {
   try {
-
     if (!currentShow) {
       throw new Error("Please select a showtime.");
     }
@@ -350,51 +363,29 @@ continueButton.addEventListener("click", async () => {
       throw new Error(`Please select ${ticketCount} seats.`);
     }
 
-    // Save booking data
     await addToCart(currentShow.id, selectedSeats);
 
-    console.log("my cartdata",getCart());
-    
-    // Show success message and wait 3 seconds
+    updateCartCount();
+
     await showToast(
-      "Success! Your seats have been added to cart",
+      "Success! Your seats have been updated in cart",
       "success",
       2000
     );
 
-    // Navigate to Cart page
     window.location.href = "../HTML/cart.html";
 
   } catch (error) {
-
     showToast(error.message, "error");
-
   }
 });
-
 
 // 18. Initialize page
 async function initSeatsPage() {
   try {
 
-    // Temporary movie selection for testing
-    if (!movieId && !initialShowtimeId) {
-
-      const data = await getDB();
-
-      const firstShow = data.showtimes[0];
-
-      if (!firstShow) {
-        throw new Error("No showtimes found.");
-      }
-
-      movieId = firstShow.movieId;
-      testShowtimeId = firstShow.id;
-    }
-
-    // Get movie ID from showtime if needed
+    // Get movie ID from URL
     if (!movieId && initialShowtimeId) {
-
       const show = await findShow(initialShowtimeId);
 
       if (show) {
@@ -403,39 +394,43 @@ async function initSeatsPage() {
     }
 
     if (!movieId) {
-      throw new Error("Movie ID is missing.");
+      throw new Error("Movie ID is missing. Please select a movie first.");
     }
 
+    // Get the selected movie
     movie = await getMovie(movieId);
 
     if (!movie) {
       throw new Error("Movie not found.");
     }
 
+    // Load branches
     await loadBranches();
 
-    // Select the branch of our test show
-    if (testShowtimeId) {
-      const testShow = await findShow(testShowtimeId);
-      branchSelect.value = testShow.branchId;
+    // Select branch if showtime ID exists
+    if (initialShowtimeId) {
+      const show = await findShow(initialShowtimeId);
+
+      if (!show || show.movieId !== String(movieId)) {
+        throw new Error("Invalid showtime for this movie.");
+      }
+
+      branchSelect.value = show.branchId;
     }
 
+    // Load dates and showtimes
     await loadDates();
 
     changeTicketCount(2);
 
   } catch (error) {
-
     console.error(error);
-    alert(error.message);
-
+    showToast(error.message, "error");
   }
 }
 
-
-// Start the application
+// Start application
 initSeatsPage();
-
 
 function showToast(message, type = "success", duration = 3000) {
 
@@ -478,3 +473,6 @@ themeButton.addEventListener("click", () => {
 
   applyTheme(newTheme);
 });
+
+
+updateCartCount();

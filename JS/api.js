@@ -56,29 +56,77 @@ async function findShow(showtimeId) {
 
 function allBookings() {
   const cancelled = load("cancelled", []);
+
   return [...db.bookings, ...load("bookings", [])].map(b => {
     const show = db.showtimes.find(s => s.id === b.showtimeId);
-    const full = { date: show.date, time: show.time, movieId: show.movieId,
-      branchId: show.branchId, hallId: show.hallId, ...b };
-    if (cancelled.includes(b.id)) full.status = "cancelled";
-    else if (full.date < day()) full.status = "completed";
+
+    const full = {
+      date: show?.date ?? b.date,
+      time: show?.time ?? b.time,
+      movieId: show?.movieId ?? b.movieId,
+      branchId: show?.branchId ?? b.branchId,
+      hallId: show?.hallId ?? b.hallId,
+      ...b
+    };
+
+    if (cancelled.includes(b.id)) {
+      full.status = "cancelled";
+    } else if (full.date < day()) {
+      full.status = "completed";
+    }
+
     return full;
   });
 }
-
 async function getSeats(showtimeId) {
   const show = await findShow(showtimeId);
+
+  if (!show) {
+    throw new Error("Showtime not found");
+  }
+
   const hall = db.halls.find(h => h.id === show.hallId);
-  const taken = [
-    ...db.seatMaps.find(x => x.showtimeId === show.id).occupied,
-    ...allBookings().filter(b => b.showtimeId === show.id && b.date === show.date &&
-      b.status !== "cancelled").flatMap(b => b.seats)
-  ];
-  return hall.rows.flatMap(row => Array.from({ length: hall.seatsPerRow }, (_, i) => {
-    const id = row + (i + 1);
-    return { id, row, number: i + 1, price: show.price,
-      status: taken.includes(id) ? "occupied" : "available" };
-  }));
+
+  if (!hall) {
+    throw new Error("Hall not found");
+  }
+
+  const seatMap = db.seatMaps.find(
+    x => x.showtimeId === show.id
+  );
+
+  const occupiedSeats = seatMap?.occupied ?? [];
+
+  const bookedSeats = allBookings()
+    .filter(b =>
+      b.showtimeId === show.id &&
+      b.status !== "cancelled"
+    )
+    .flatMap(b => b.seats || []);
+
+  const taken = new Set([
+    ...occupiedSeats,
+    ...bookedSeats
+  ]);
+
+  return hall.rows.flatMap(row =>
+    Array.from(
+      { length: hall.seatsPerRow },
+      (_, i) => {
+        const id = row + (i + 1);
+
+        return {
+          id,
+          row,
+          number: i + 1,
+          price: show.price,
+          status: taken.has(id)
+            ? "occupied"
+            : "available"
+        };
+      }
+    )
+  );
 }
 
 // ---------- Cart ----------
@@ -88,16 +136,60 @@ const clearCart = () => save("cart", []);
 
 // adding the same showtime again replaces its seats
 async function addToCart(showtimeId, seats) {
-  if (!seats.length) throw new Error("Choose at least one seat");
-  const free = (await getSeats(showtimeId)).filter(s => s.status === "available").map(s => s.id);
-  if (!seats.every(s => free.includes(s))) throw new Error("Seat not available");
+  if (!seats || !seats.length) {
+    throw new Error("Choose at least one seat");
+  }
+
   const show = await findShow(showtimeId);
-  const cart = getCart().filter(c => c.showtimeId !== show.id);
-  cart.push({ showtimeId: show.id, movieId: show.movieId, branchId: show.branchId,
-    hallId: show.hallId, date: show.date, time: show.time, format: show.format,
-    price: show.price, seats: [...new Set(seats)] });
+
+  if (!show) {
+    throw new Error("Showtime not found");
+  }
+
+  // Remove duplicate seat IDs
+  const uniqueSeats = [...new Set(seats)];
+
+  // Check seat availability
+  const availableSeats = await getSeats(showtimeId);
+
+  const free = availableSeats
+    .filter(s => s.status === "available")
+    .map(s => s.id);
+
+  const unavailable = uniqueSeats.filter(
+    seat => !free.includes(seat)
+  );
+
+  if (unavailable.length) {
+    throw new Error(
+      `These seats are not available: ${unavailable.join(", ")}`
+    );
+  }
+
+  // Replace the old seats for the same showtime
+  const cart = getCart().filter(
+    c => c.showtimeId !== show.id
+  );
+
+  cart.push({
+    showtimeId: show.id,
+    movieId: show.movieId,
+    branchId: show.branchId,
+    hallId: show.hallId,
+    date: show.date,
+    time: show.time,
+    format: show.format,
+    price: show.price,
+    seats: uniqueSeats
+  });
+
   save("cart", cart);
 }
+function updateCartCount() {
+  const badge = document.getElementById("cartCount");
+  if (badge) badge.textContent = getCart().reduce((n, c) => n + c.seats.length, 0);
+}
+
 
 async function getTotals(code = "") {
   const { offers, settings } = await getDB();
@@ -187,3 +279,26 @@ function subscribe(email) {
   if (list.includes(email)) throw new Error("Already subscribed");
   save("subscribers", [...list, email]);
 }
+
+const authBtn = document.getElementById("authBtn");
+
+if (authBtn) {
+  if (currentUser()) {
+    authBtn.textContent = "Logout";
+    authBtn.href = "#";
+    authBtn.onclick = e => {
+      e.preventDefault();
+      logout();
+      location.reload();
+    };
+  } else {
+    const page = location.pathname.split("/").pop() + location.search;
+    authBtn.href = `login.html?next=${encodeURIComponent(page)}`;
+  }
+}
+
+
+window.addEventListener("storage", () => location.reload());
+window.addEventListener("pageshow", e => {
+  if (e.persisted) location.reload();
+});

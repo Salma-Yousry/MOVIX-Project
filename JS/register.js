@@ -70,7 +70,16 @@ registerForm.addEventListener("submit", async function (e) {
 
         // Go to Login page after 3 seconds
         setTimeout(function () {
-            window.location.href = "../HTML/login.html";
+
+            const params = new URLSearchParams(window.location.search);
+
+            const nextPage = params.get("next") || "home.html";
+
+
+            window.location.href =
+    `login.html?next=${encodeURIComponent(nextPage)}`;
+
+            
         }, 3000);
 
     } catch (error) {
@@ -106,3 +115,6 @@ themeBtn.addEventListener("click", function () {
   localStorage.setItem("movixTheme", theme);
   applyTheme(theme);
 });
+
+const next = new URLSearchParams(location.search).get("next") || "home.html";
+document.querySelector(".sign_in a").href = `login.html?next=${encodeURIComponent(next)}`;

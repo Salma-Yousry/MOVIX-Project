@@ -140,14 +140,22 @@ for (let i = 0; i < 3; i++) {
 document.getElementById("continue-booking").onclick = function () {
 
     for (let i = 0; i < 3; i++) {
+
         if (times[i].checked && movieShowtimes[i]) {
-            localStorage.setItem("booking", JSON.stringify(movieShowtimes[i]));
-            window.location.href = "booking-seat.html";
+
+            const selectedShow = movieShowtimes[i];
+
+            // Send real movie ID and showtime ID
+            const url = `seats.html?movieId=${encodeURIComponent(movie.id)}&showtimeId=${encodeURIComponent(selectedShow.id)}`;
+
+            window.location.href = url;
+
             return;
         }
     }
 
-    alert("choose your date");
+    alert("Choose your date");
+
 };
 
 
