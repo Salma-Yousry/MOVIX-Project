@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOVIX | All Movies</title>
+        <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="../CSS/movies.css">
+    <link rel="stylesheet" href="../CSS/movie-details-dark-mode.css">
+    <link rel="stylesheet" href="./node_modules/@fortawesome/fontawesome-free/css/all.min.css">
+</head>
+<body class="light-mode">
+    
+<header>
+
+    <!-- Left Side -->
+    <div class="left-side">
+
+        <!-- Logo -->
+        <div class="logo">
+            <i class="fa-solid fa-film"></i>
+            <p>MOVIX</p>
+        </div>
+
+        <!-- Navigation -->
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="movies.html" class="active">Movies</a>
+            <a href="coming-soon.html">Coming Soon</a>
+            <a href="about.html">About Us</a>
+        </nav>
+
+    </div>
+
+    <!-- Right Side -->
+    <div class="rigt-side">
+
+        <!-- Dark & Light Mode -->
+        <div class="dark-light">
+            <i class="fa-solid fa-sun"></i>
+        </div>
+
+        <!-- My Tickets -->
+        <div class="my-tickets">
+            <i class="fa-solid fa-ticket"></i>
+            <span>My Tickets</span>
+        </div>
+
+        <!-- Sign In -->
+        <div class="sign-in">
+            <i class="fa-solid fa-user"></i>
+            <span>Sign In</span>
+        </div>
+
+        <!-- Shopping Bag -->
+        <div class="cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-count">2</span>
+        </div>
+
+        <!-- Menu Icon -->
+        <div class="menu-icon">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </div>
+
+</header>
+
+<div class="movies-title">
+    <h1>All Movies</h1>
+    <p>Browse current releases and reserve seats across all MOVIX branches.</p>
+</div>
+
+
+
+    <!-- Search -->
+  <section class="search-box">
+
+
+<!-- search by movie name -->
+<div class="title-search">
+<i class="fa-solid fa-magnifying-glass"></i>
+<input type="text" placeholder="search by movie title">
+</div>
+
+
+<!-- باقي السيرشات -->
+<div class="other-filters">
+
+    <select id="genre">
+        <option value="all">All Genres</option>
+    </select>
+
+    <select id="language">
+        <option value="all">All Languages</option>
+    </select>
+
+    <select id="sort">
+        <option value="popularity">Sort: Popularity</option>
+        <option value="rating">Highest Rating</option>
+        <option value="newest">Newest Release</option>
+    </select>
+
+</div>
+
+  </section>
+
+
+
+<section class="movies-section container-fluid">
+
+    <div class="row g-4" id="movies-container">
+
+        <!-- Movies Cards -->
+
+    </div>
+
+    <!-- Pagination -->
+    <nav class="mt-5">
+        <ul class="pagination justify-content-center" id="pagination">
+
+        </ul>
+    </nav>
+
+</section>
+
+
+
+
+
+
+
+    <script src="../JS/movies.js"></script>
+</body>
+</html>

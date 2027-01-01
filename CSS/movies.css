@@ -1,0 +1,447 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--film-description-background);
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--header-bg);
+    border-bottom: 1px solid var(--white-transparent);
+    min-height: 60px;
+    width: 100%;
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Left Side */
+
+.left-side {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+/* Logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.left-side p {
+    color: var(--white-color);
+    font-size: 25px;
+    font-weight: bold;
+    font-family: Georgia, serif;
+    margin: 0;
+}
+
+.fa-film {
+    color: var(--primary-color);
+    transform: scaleY(1.5);
+    font-size: 20px;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--nav-text);
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+}
+
+/* Right Side */
+
+.rigt-side {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Dark & Light Mode */
+
+.dark-light {
+    background-color: transparent;
+    border: 1px solid var(--white-transparent);
+    border-radius: 50%;
+    height: 42px;
+    width: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.fa-sun {
+    color: var(--white-color);
+    font-size: 18px;
+}
+
+/* My Tickets */
+
+.my-tickets {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--white-color);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Sign In */
+
+.sign-in {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--white-color);
+    border: 1px solid var(--white-transparent);
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.sign-in:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+/* Shopping Bag */
+
+.cart {
+    background-color: var(--cart-bg);
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    cursor: pointer;
+}
+
+.cart-count {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: var(--primary-color);
+    color: black;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
+@media (max-width: 1024px) {
+
+    header {
+        padding: 10px 15px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    .rigt-side {
+        gap: 15px;
+    }
+
+    .left-side {
+        gap: 15px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 10px;
+    }
+
+    .left-side p {
+        font-size: 20px;
+    }
+
+    .fa-film {
+        font-size: 16px;
+    }
+
+    .rigt-side {
+        gap: 10px;
+    }
+
+    .my-tickets,
+    .sign-in {
+        display: none;
+    }
+
+    .dark-light,
+    .cart {
+        width: 35px;
+        height: 35px;
+    }
+
+    .cart-count {
+        width: 16px;
+        height: 16px;
+        font-size: 10px;
+    }
+
+    .menu-icon {
+        font-size: 20px;
+    }
+
+}
+
+/* Menu Icon */
+
+.menu-icon {
+    display: none;
+    color: var(--white-color);
+    font-size: 22px;
+    cursor: pointer;
+}
+
+
+.movies-title {
+    padding: 25px 30px;
+}
+
+.movies-title h1 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: bold;
+    color: var(--white-color);
+    margin-bottom: 8px;
+}
+
+.movies-title p {
+    font-size: 14px;
+    color: var(--nav-text);
+    margin: 0;
+}
+
+
+/* Search Box */
+
+.search-box {
+    min-height: 120px;
+    background-color: var(--header-bg);
+    border: 1px solid var(--input-border);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 15px;
+    margin: 0 30px;
+}
+
+/* Search By Movie Title */
+
+.title-search {
+    min-height: 40px;
+    background-color: var(--input-background);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid var(--input-border);
+    border-radius: 10px;
+    padding: 10px 15px;
+}
+
+.title-search i {
+    color: var(--nav-text);
+}
+
+.title-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    color: var(--text-color);
+}
+
+.title-search input::placeholder {
+    color: var(--nav-text);
+}
+
+/* Other Filters */
+
+.other-filters {
+    display: flex;
+    gap: 10px;
+}
+
+.other-filters select {
+    flex: 1;
+    min-width: 0;
+    min-height: 40px;
+    border: 1px solid var(--input-border);
+    border-radius: 10px;
+    background-color: var(--input-background);
+    color: var(--text-color);
+    padding: 0 10px;
+    font-size: 16px;
+    cursor: pointer;
+    outline: none;
+}
+
+.other-filters select:focus {
+    border-color: var(--primary-color);
+}
+
+/* Movies Section */
+
+.movies-section {
+    padding: 30px;
+}
+
+/* Movie Card */
+
+.movie-card {
+    background-color: var(--header-bg);
+    border: 1px solid var(--input-border);
+    border-radius: 18px;
+    overflow: hidden;
+    height: 100%;
+}
+
+.movie-image {
+    position: relative;
+}
+
+.movie-image img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+}
+
+/* Rating */
+
+.movie-rating {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: var(--rating-bg);
+    color: var(--rating-text);
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+/* Movie Format */
+
+.movie-format {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: var(--cart-bg);
+    color: var(  --format-text);
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+/* Movie Information */
+
+.movie-info {
+    padding: 20px;
+    color: var(--text-color);
+}
+
+.movie-info h5 {
+    font-weight: bold;
+    color: var(--white-color);
+}
+
+.movie-info p {
+    font-size: 14px;
+    color: var(--nav-text);
+}
+
+/* Movie Buttons */
+
+.movie-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.movie-book-btn {
+    flex: 1;
+    background-color: var(--primary-color);
+    color: var(--button-text);
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.movie-details-btn {
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    border-radius: 10px;
+    padding: 12px;
+    text-decoration: none;
+}
+
+.movie-details-btn:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+/* Pagination */
+
+.movies-section nav {
+    display: flex;
+    justify-content: center;
+}
+
+.pagination .page-link {
+    background-color: var(--header-bg);
+    color: var(--text-color);
+    border-color: var(--input-border);
+}
+
+.pagination .active .page-link {
+    background-color: var(--primary-color);
+    color: var(--button-text);
+    border-color: var(--primary-color);
+}
+
