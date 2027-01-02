@@ -1,4 +1,3 @@
-
 (() => {
   const page = location.pathname.split("/").pop() || "index.html";
   const here = page + location.search;
@@ -52,14 +51,56 @@
       return;
     }
 
-    // 4) Sign In returns to the current page, and becomes Logout after login
-    document.querySelectorAll('.sign-in, .nav-links a[href$="login.html"]').forEach(a => {
-      if (isGuest()) { a.href = loginUrl(here); return; }
-      const label = a.querySelector("span");
-      if (label) label.textContent = "Logout";
-      else a.lastChild.textContent = " Logout";
-      a.href = "index.html";
-      a.addEventListener("click", () => localStorage.removeItem("currentUser"));
-    });
+    // 4) Sign In returns to the current page, and becomes a profile menu after login
+    const links = document.querySelectorAll('.sign-in, .nav-links a[href$="login.html"]');
+    if (isGuest()) {
+      links.forEach(a => a.href = loginUrl(here));
+      return;
+    }
+    links.forEach(a => a.classList.contains("sign-in") ? addProfile(a) : a.remove());
   });
+
+  function addProfile(signInLink) {
+    const css = document.createElement("link");
+    css.rel = "stylesheet";
+    css.href = "../CSS/profile.css";
+    document.head.append(css);
+
+    const user = JSON.parse(localStorage.getItem("currentUser"));
+
+    const box = document.createElement("div");
+    box.className = "profile";
+    box.innerHTML = `
+      <button type="button" class="profile-btn" aria-label="Profile" aria-expanded="false">
+        <span class="profile-avatar"></span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <div class="profile-menu" hidden>
+        <strong></strong>
+        <small></small>
+        <button type="button" class="profile-logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+      </div>`;
+
+    // textContent keeps the user's data from being read as HTML
+    const btn = box.querySelector(".profile-btn");
+    const menu = box.querySelector(".profile-menu");
+    box.querySelector(".profile-avatar").textContent = user.fullName.trim().charAt(0).toUpperCase();
+    box.querySelector("strong").textContent = user.fullName;
+    box.querySelector("small").textContent = user.email;
+
+    const show = open => {
+      menu.hidden = !open;
+      btn.setAttribute("aria-expanded", open);
+    };
+    btn.addEventListener("click", () => show(menu.hidden));
+    document.addEventListener("click", e => { if (!box.contains(e.target)) show(false); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") show(false); });
+
+    box.querySelector(".profile-logout").addEventListener("click", () => {
+      localStorage.removeItem("currentUser");
+      location.href = "index.html";
+    });
+
+    signInLink.replaceWith(box);
+  }
 })();

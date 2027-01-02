@@ -1,0 +1,95 @@
+.profile {
+  position: relative;
+}
+.profile-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 8px 3px 3px;
+  border: 1px solid var(--border-color);
+  border-radius: 30px;
+  background: var(--surface-color);
+  color: var(--text-color);
+  cursor: pointer;
+}
+.profile-btn:hover,
+.profile-btn[aria-expanded="true"] {
+  border-color: var(--primary-color);
+}
+.profile-avatar {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  color: white;
+  font-weight: 700;
+}
+.profile-btn i {
+  font-size: 10px;
+  transition: transform 0.2s;
+}
+.profile-btn[aria-expanded="true"] i {
+  transform: rotate(180deg);
+}
+
+/* Drop-down box */
+.profile-menu {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: -45px;
+  z-index: 110;
+  width: 240px;
+  max-width: 80vw;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: var(--surface-color);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
+  animation: drop 0.2s ease;
+}
+@keyframes drop {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+.profile-menu strong {
+  padding: 8px 10px 0;
+  font-size: 15px;
+}
+.profile-menu small {
+  padding: 0 10px 10px;
+  margin-bottom: 6px;
+  color: var(--secondary-text);
+  border-bottom: 1px solid var(--border-color);
+  overflow-wrap: anywhere;
+}
+.profile-logout {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--text-color);
+  font: 14px Arial, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+.profile-logout:hover {
+  background: var(--light-pink);
+}
+.profile-logout {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+body.dark-mode .profile-logout {
+  color: white;
+}
