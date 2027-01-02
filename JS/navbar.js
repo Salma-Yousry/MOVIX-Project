@@ -270,27 +270,3 @@ document.addEventListener("click", (event) => {
         }
     }
 });
-
-// =====================================
-// CART COUNT
-// =====================================
-
-function updateCartCount() {
-
-    const cartCount = document.getElementById("cart-count");
-
-    if (!cartCount) return;
-
-    const cart = getCart();
-
-    const totalTickets = cart.reduce((total, item) => {
-        return total + item.seats.length;
-    }, 0);
-
-    cartCount.textContent = totalTickets;
-
-    cartCount.hidden = totalTickets === 0;
-}
-
-// Update cart count when page loads
-updateCartCount();

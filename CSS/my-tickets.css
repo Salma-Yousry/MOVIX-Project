@@ -245,3 +245,14 @@ body {
     gap: 10px;
   }
 }
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #252329;
+  --border: #57535a;
+  --text: #fff;
+  --muted: #c9c5cc;
+}
+:root[data-theme="dark"] .seats { color: #ffb2bd; }
+:root[data-theme="dark"] .badge { background: #14532d; color: #dcfce7; }
+:root[data-theme="dark"] .badge.cancelled { background: #7f1d1d; color: #fee2e2; }

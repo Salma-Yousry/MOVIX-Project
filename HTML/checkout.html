@@ -3,35 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="../CSS/checkout.css">
+    <title>MOVIX | Checkout</title>
+    
     <link rel="stylesheet" href="../CSS/movie-details-dark-mode.css">
-<link rel="stylesheet" href="../node_modules/@fortawesome/fontawesome-free/css/all.min.css">
-<link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="../CSS/style.css">
+<link rel="stylesheet" href="../CSS/checkout.css">
 
+  <script src="../JS/auth.js"></script>
 </head>
 <body class="light-mode">
-<header>
-    <!-- left side -->
-<div class="left-side">
-<!--  1 logo -->
- <div>
-    <i class="fa-solid fa-film"></i>
-   <p>MOVIX</p>   
-</div>
+<header class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <img src="../images/Imgss/Logo-Icon.svg" alt="">
+      <span>MOVIX</span>
+    </a>
 
-</div>
+    <!-- ⚠️from team -->
+    <nav class="nav-links" id="nav-menu">
+      <a href="../HTML/index.html">Home</a>
+      <a href="../HTML/movies.html">Movies</a>
+      <a href="../HTML/index.html#coming-soon">Coming Soon</a>
+      <a href="../HTML/index.html#about">About Us</a>
+      <a href="../HTML/my-tickets.html" class="mobile-only">My Tickets</a>
+      <a href="../HTML/login.html" class="mobile-only">Sign In</a>
+    </nav>
 
-<!-- right side -->
-<div class="rigt-side">
-    
-<div class="lock"><i class="fa-solid fa-lock"></i></div>
- 
-<div class="my-tickets"><span>Secure Box Office Checkout</span></div>
-
-<div class="dark-light"><i class="fa-solid fa-moon"></i></div>
-
-</div>
+    <div class="nav-actions">
+<!--searsh--> 
+      <div class="search-wrap" id="search-wrap">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="search" id="movie-search" placeholder="Search films..." aria-label="Search films" autocomplete="off">
+        </div>
+<!--Search-Result--><!--will be activated in js-->        
+        <ul class="search-results" id="search-results"></ul>
+      </div>
+<!--on mobile-->      
+      <button type="button" class="icon-btn" id="search-toggle" aria-label="Open search">
+        <i class="fa-solid fa-magnifying-glass"></i></button>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch theme">
+        <i class="fa-regular fa-moon" id="theme-icon"></i>
+        <svg id="sun-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v3 M12 19v3 M2 12h3 M19 12h3 M5 5l2 2 M17 17l2 2 M19 5l-2 2 M7 17l-2 2"/>
+        </svg>
+      </button>
+      <!--⚠️-->
+      <a href="../HTML/my-tickets.html" class="my-tickets"><i class="fa-solid fa-ticket"></i> My Tickets</a>
+      <a href="../HTML/login.html" class="sign-in"><i class="fa-solid fa-user"></i> Sign In</a>
+      <a href="../HTML/cart.html" class="cart" aria-label="Cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <!-- ⚠️ tell agreement with salma-->
+        <span class="cart-count" id="cart-count" hidden></span>
+      </a>
+      <button type="button" class="icon-btn" id="menu-toggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
 </header>
 
 <div class="checkout-title">
@@ -191,6 +221,8 @@
 
 
 
+    <script src="../JS/api.js"></script>
+    <script src="../JS/navbar.js"></script>
     <script src="../JS/checkout.js"></script>
 </body>
 </html>

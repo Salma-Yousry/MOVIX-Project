@@ -73,11 +73,10 @@ loginForm.addEventListener("submit", async function(e) {
 
         // Navigate after 3 seconds
         setTimeout(function() {
-           const params = new URLSearchParams(window.location.search);
-const nextPage = params.get("next") || "index.html";
+           const nextPage = getNext();
 
 window.location.href = nextPage;
-        }, 3000);
+        }, 1200);
 
     } catch(error) {
 
@@ -94,22 +93,3 @@ window.location.href = nextPage;
     }
 
 });
-
-const themeBtn = document.querySelector(".mood");
-
-function applyTheme(theme) {
-  const isDark = theme === "dark";
-  document.body.classList.toggle("dark", isDark);
-  themeBtn.innerHTML = `<i class="fa-solid fa-${isDark ? "sun" : "moon"}"></i>`;
-}
-
-applyTheme(localStorage.getItem("movixTheme") || "light");
-
-themeBtn.addEventListener("click", function () {
-  const theme = document.body.classList.contains("dark") ? "light" : "dark";
-  localStorage.setItem("movixTheme", theme);
-  applyTheme(theme);
-});
-
-const next = new URLSearchParams(location.search).get("next") || "index.html";
-document.querySelector(".index-page a").href = `register.html?next=${encodeURIComponent(next)}`;

@@ -160,16 +160,13 @@ async function getmovies() {
                         <p>
                             ${movie.genres[0]} ·
                             ${movie.language} ·
-                            ${movie.durationMinutes} min ·
+                            ${movie.durationMinutes ? movie.durationMinutes + ' min ·' : ''}
                             ${movie.year}
                         </p>
 
                         <div class="movie-buttons">
 
-                            <a class="movie-book-btn"
-                               href="seats.html?id=${movie.id}">
-                                Book Now
-                            </a>
+                            ${movie.status === "now_showing" ? `<a class="movie-book-btn" href="seats.html?movieId=${movie.id}">Book Now</a>` : ""}
 
                             <a class="movie-details-btn"
                                href="movie-details.html?id=${movie.id}">
@@ -249,6 +246,9 @@ async function getmovies() {
     searchInput.addEventListener("input", filterMovies);
 
 
+    // search text coming from the navbar
+    searchInput.value = new URLSearchParams(location.search).get("search") || "";
+
     // First Display
 
     filterMovies();
@@ -256,24 +256,3 @@ async function getmovies() {
 }
 
 getmovies();
-// light mode
-
-let darkLight = document.querySelector(".dark-light");
-
-if (localStorage.getItem("theme") === "dark") {
-    document.body.classList.remove("light-mode");
-} else {
-    document.body.classList.add("light-mode");
-}
-
-darkLight.addEventListener("click", function() {
-
-    document.body.classList.toggle("light-mode");
-
-    if (document.body.classList.contains("light-mode")) {
-        localStorage.setItem("theme", "light");
-    } else {
-        localStorage.setItem("theme", "dark");
-    }
-
-});

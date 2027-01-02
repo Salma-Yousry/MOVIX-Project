@@ -47,7 +47,7 @@ overview.textContent = movie.overview;
 // descriotion of film
 let meta = document.getElementById("movie-meta");
 
-meta.textContent = `${movie.genres.join("  ,  ")} · ${movie.durationMinutes} min · ${movie.year} · ${movie.language}`;
+meta.textContent = `${movie.genres.join("  ,  ")} · ${movie.durationMinutes ? movie.durationMinutes + ' min · ' : ''}${movie.year} · ${movie.language}`;
 
 
 
@@ -64,43 +64,32 @@ if (movie.cast[2] !== undefined) {
 
 // تاريخ العرض الي هنشتغل عليها
 // هاتيلي عروض الفيلم ده، اللي لسه ميعادها مجاش أو النهارده
-let today = new Date().toLocaleDateString("en-CA");
-
-let movieShowtimes = showtimes.filter(function(show) {
-    return show.movieId == movie.id && show.date >= today;
-});
-
-
-    console.log(movieShowtimes);
-
-// رتبي العروض من الأقرب للأبعد
-movieShowtimes.sort((a, b) =>
-    a.date.localeCompare(b.date) || a.time.localeCompare(b.time)
-);
+const allShows = (await getShowtimes(movie.id))
+    .filter(show => new Date(`${show.date}T${show.time}`) > new Date());
+let movieShowtimes = [];
 
 let dates = document.querySelectorAll('input[name="date"]');
 let times = document.querySelectorAll('input[name="time"]');
 
-for (let i = 0; i < 3; i++) {
-    let show = movieShowtimes[i];
-    let dateBox = document.getElementById("date" + (i + 1));
-    let timeBox = document.getElementById("time" + (i + 1));
-    let ticketBox = document.getElementById("tickt" + (i + 1));
+const cinema = document.getElementById("cinema-select");
+cinema.innerHTML = (await getBranches())
+    .map(branch => `<option value="${branch.id}">${branch.name}</option>`).join("");
 
-    if (show) {
-        dateBox.textContent = show.date;
-        timeBox.textContent = show.time;
-        ticketBox.textContent = `${show.format} - $${show.price}`;
-    } else {
-        dateBox.textContent = "no available date";
-        timeBox.textContent = "-";
-        ticketBox.textContent = "-";
-        dates[i].disabled = true;   // مايتختارش
-        times[i].disabled = true;
-        dates[i].checked = false;
-        times[i].checked = false;
+function renderShows() {
+    movieShowtimes = allShows.filter(show => show.branchId === cinema.value);
+
+    for (let i = 0; i < 3; i++) {
+        const show = movieShowtimes[i];
+        dates[i].checked = times[i].checked = false;
+        dates[i].disabled = times[i].disabled = !show;
+        document.getElementById("date" + (i + 1)).textContent = show ? show.date : "no available date";
+        document.getElementById("time" + (i + 1)).textContent = show ? show.time : "-";
+        document.getElementById("tickt" + (i + 1)).textContent = show ? `${show.format} - $${show.price}` : "-";
     }
 }
+
+cinema.onchange = renderShows;
+renderShows();
 
 
 let trailerModal = document.getElementById("trailer-modal");

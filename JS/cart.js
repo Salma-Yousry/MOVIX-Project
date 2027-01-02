@@ -98,52 +98,8 @@ var next = free
   localStorage.setItem('promo', code);
     await render();
   };
-var busy = false;
-
-$('checkout').addEventListener('click', async function(e) {
-
-    e.preventDefault();
-
-    var user = currentUser();
-
-    // لو اليوزر مش عامل Login
-    if (!user) {
-
-        window.location.href =
-            'register.html?next=cart.html';
-
-        return;
-    }
-
-    // لو عامل Login
-    if (busy) return;
-
-    busy = true;
-
-    try {
-
-        var created = await checkout(
-            {
-                fullName: user.fullName,
-                email: user.email
-            },
-            'card',
-            code
-        );
-
-        localStorage.removeItem('promo');
-
-        window.location.href =
-            'checkout.html?ref=' +
-            created.map(b => b.reference).join(',');
-
-    } catch (err) {
-
-        say(err.message);
-        busy = false;
-
-    }
-
+$('checkout').addEventListener('click', () => {
+    window.location.href = 'checkout.html';
 });
   await render();
 })();

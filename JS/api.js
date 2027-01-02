@@ -130,15 +130,20 @@ async function getSeats(showtimeId) {
 }
 
 // ---------- Cart ----------
-const getCart = () => load("cart", []).filter(c => c.date >= day());
+// every account has its own cart, guests have none
+const cartKey = () => {
+    const user = load("currentUser", null);
+    return user ? `cart_${user.id}` : null;
+};
+const getCart = () => cartKey() ? load(cartKey(), []).filter(c => c.date >= day()) : [];
 
 const removeFromCart = index => {
-    save("cart", getCart().filter((_, i) => i !== index));
+    save(cartKey(), getCart().filter((_, i) => i !== index));
     updateCartCount();
 };
 
 const clearCart = () => {
-    save("cart", []);
+    save(cartKey(), []);
     updateCartCount();
 };
 
@@ -185,7 +190,8 @@ async function addToCart(showtimeId, seats) {
     seats: uniqueSeats
   });
 
-  save("cart", cart);
+  if (!cartKey()) throw new Error("Please sign in first");
+  save(cartKey(), cart);
   updateCartCount()
 }
 
@@ -195,9 +201,8 @@ function updateCartCount() {
 
     if (!badge) return;
 
-    const total = getCart().reduce((sum, item) => {
-        return sum + item.seats.length;
-    }, 0);
+    // one booking = one showtime, whatever the number of seats
+    const total = getCart().length;
 
     badge.textContent = total;
 

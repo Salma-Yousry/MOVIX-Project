@@ -345,3 +345,7 @@ h1 {
     height: 72px;
   }
 }
+/* print: ticket only, no site header or buttons */
+@media print {
+  .navbar, .confirm-actions { display: none !important; }
+}

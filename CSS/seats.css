@@ -493,22 +493,8 @@ aside {
 /* Responsive */
 
 @media (max-width: 650px) {
-  .navbar {
-    flex-wrap: wrap;
-    gap: 15px;
-  }
 
-  .nav-links {
-    order: 3;
-    width: 100%;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
-  }
 
-  .nav-links a {
-    font-size: 13px;
-  }
 }
 
 .auth-btn {
